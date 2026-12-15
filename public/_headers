@@ -1,0 +1,12 @@
+/assets/*
+  Cache-Control: public, max-age=604800, immutable
+/logo.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/notices.txt
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/
+  Cache-Control: no-cache
+  Link: </assets/cover/barrel.e47dea27109b.webp>; rel=preload; as=image; fetchpriority=high, </assets/cover/glass.e25d24f15bc3.webp>; rel=preload; as=image; fetchpriority=high, </assets/cover/landscape.172e5a818cf8.webp>; rel=preload; as=image; fetchpriority=high
+/index.html
+  Cache-Control: no-cache
+  Link: </assets/cover/barrel.e47dea27109b.webp>; rel=preload; as=image; fetchpriority=high, </assets/cover/glass.e25d24f15bc3.webp>; rel=preload; as=image; fetchpriority=high, </assets/cover/landscape.172e5a818cf8.webp>; rel=preload; as=image; fetchpriority=high

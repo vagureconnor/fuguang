@@ -1,0 +1,4228 @@
+[
+  {
+    "file": "cover/mist.jpg",
+    "title": "Black and white fog foggy 234272",
+    "author": "Alex Fu",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-and-white-fog-foggy-234272.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "cover/barrel.webp",
+    "title": "赴光 50 mm · 镜筒",
+    "author": "@CC",
+    "license": "项目原创",
+    "sourceUrl": "tools/barrel.py",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "cover/coating.webp",
+    "title": "赴光 50 mm · 镀膜反射",
+    "author": "@CC",
+    "license": "项目原创",
+    "sourceUrl": "tools/barrel.py",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "shibuya/crossing.jpg",
+    "title": "国内の新規感染者は１５１６ (51008728635) · 涩谷路口，楼面与斑马线分区重投影、调色；路面细节取自 Syced 下列出租车照片（CC0）",
+    "author": "Antonio Tajuelo",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:国内の新規感染者は１５１６_(51008728635).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "shibuya/taxi.webp",
+    "title": "Tokyo taxi with special equipment on its roof (25352) · 出租车抠图、修饰与透视校正；另提取沥青纹理合入路面",
+    "author": "Syced",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_taxi_with_special_equipment_on_its_roof_(25352).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "shibuya/van.webp",
+    "title": "Shibuya (44854323754) · 白色厢车，抠图与调色",
+    "author": "Jakob Lazzaro",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_(44854323754).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "shibuya/hatch.webp",
+    "title": "Shibuya (44854323754) · 深色轿车，抠图与调色",
+    "author": "Jakob Lazzaro",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_(44854323754).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/niepce-window.jpg",
+    "title": "Point de vue du Gras · Harry Ransom Center",
+    "author": "Nicéphore Niépce",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Untitled_(point_de_vue),_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_(cropped).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/niepce-landscape.jpg",
+    "title": "Paysage avec figures · Musée Nicéphore Niépce",
+    "author": "Nicéphore Niépce（原作），Daderot（摄）",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heliograph_on_zinc,_1825,_by_Nic%C3%A9phore_Ni%C3%A9pce_-_Paysage_avec_figures_-_Mus%C3%A9e_Nic%C3%A9phore_Ni%C3%A9pce_-_DSC06035.JPG",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/niepce-plate.jpg",
+    "title": "View from the Window at Le Gras · Harry Ransom Center",
+    "author": "Nicéphore Niépce（原作），Daderot（摄）",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_Window_at_Le_Gras,_by_Joseph_Nicephore_Niepce,_1826_or_1827,_France_-_Harry_Ransom_Center_-_University_of_Texas_at_Austin_-_DSC08424.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/daguerre-boulevard.jpg",
+    "title": "Boulevard du Temple",
+    "author": "Louis Jacques Mandé Daguerre",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/daguerre-noon.jpg",
+    "title": "Boulevard du Temple, midi",
+    "author": "Louis Jacques Mandé Daguerre",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple,_midi,_Daguerre.png",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/daguerre-studio.jpg",
+    "title": "Zátiší (Ateliér umělce) · Kynžvart, KY 15550",
+    "author": "Louis Jacques Mandé Daguerre",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyn%C5%BEvart_Daguerreotype_(02).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/talbot-china.jpg",
+    "title": "The Pencil of Nature, III: Articles of China",
+    "author": "William Henry Fox Talbot",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talbot_The_Pencil_of_Nature_plate_III.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/talbot-glass.jpg",
+    "title": "Articles of Glass · The Metropolitan Museum of Art, DP161803",
+    "author": "William Henry Fox Talbot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Articles_of_Glass_MET_DP161803.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/talbot-lace.jpg",
+    "title": "The Pencil of Nature, XX: Lace · The Metropolitan Museum of Art, DP147249",
+    "author": "William Henry Fox Talbot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lace_MET_DP147249.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/atkins-cystoseira.jpg",
+    "title": "Cystoseira ericoides · NYPL 419694",
+    "author": "Anna Atkins · New York Public Library",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cystoseira_ericoides_(NYPL_b11861683-419694).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/atkins-introduction.jpg",
+    "title": "Photographs of British Algae: Introduction · NYPL 419691",
+    "author": "Anna Atkins · New York Public Library",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Introduction_(NYPL_b11861683-419691).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/atkins-laminaria.jpg",
+    "title": "Laminaria saccharina · NYPL 419698",
+    "author": "Anna Atkins · New York Public Library",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laminaria_saccharina_(NYPL_b11861683-419698).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/muybridge-sallie.jpg",
+    "title": "Sallie Gardner at a Gallop · LOC 97502309",
+    "author": "Eadweard Muybridge · Library of Congress",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/muybridge-occident.jpg",
+    "title": "Occident. Owned by Leland Stanford. Driven by Jas. Tennant · LOC 2005694393",
+    "author": "Eadweard Muybridge · Library of Congress",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Occident._Owned_by_Leland_Stanford._Driven_by_Jas._Tennant_LCCN2005694393.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/muybridge-diagram.jpg",
+    "title": "The Horse in Motion: Sallie Gardner, diagram of foot movements · LOC 2007678037",
+    "author": "Eadweard Muybridge · Library of Congress",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_horse_in_motion,_illus._by_Muybridge._%22Sallie_Gardner,%22_owned_by_Leland_Stanford,_running_at_a_1-40_gait_over_the_Palo_Alto_track,_19_June_1878-_2_frames_showing_diagram_of_foot_LCCN2007678037.tif",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/kodak-no-1.jpg",
+    "title": "Kodak No. 1",
+    "author": "Bronger",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodak_nr_1.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/kodak-patent.jpg",
+    "title": "G. Eastman, Camera · US 388,850 · NARA 50926052",
+    "author": "George Eastman（发明人），制图者未署名 · US Patent Office",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:G._Eastman_Camera_-_NARA_-_50926052.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/kodak-gallia.jpg",
+    "title": "George Eastman onboard the S.S. Gallia",
+    "author": "Frederick Church",
+    "license": "PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Eastman_onboard_the_S.S._Gallia.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-a/ext-gemma-frisius-1545.png",
+    "title": "First published picture of camera obscura in Gemma Frisius' 1545 book De Radio Astronomica et Geometrica\"",
+    "author": "Gemma Frisius",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1545_gemma_frisius_-_camera_obscura_-_121704_1_1.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-kircher-camera-obscura-1646.jpg",
+    "title": "Illustration of \"portable\" camera obscura in Kircher's Ars Magna Lucis Et Umbra (1646)",
+    "author": "Athanasius Kircher",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1646_Athanasius_Kircher_-_Camera_obscura.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-pinhole-diagram.png",
+    "title": "SVG redraw of Image:Pinhole-camera.png",
+    "author": "en:User:DrBob (original); en:User:Pbroks13 (redraw)",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinhole-camera.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-susse-freres-daguerreotype-1839.jpg",
+    "title": "The image shows the Susse Frères Daguerreotype camera from 1839, in exhibition in the Westlicht Photography Museum in Vienna, Austria. Two months before the pub",
+    "author": "Liudmila & Nelson",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Susse_Fr%C3%A8res_Daguerreotype_camera_1839.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-daguerreotype-head-clamp.jpg",
+    "title": "Device to hold heads still during the long exposure time required to make a Daguerreotype portrait",
+    "author": "Roi Boshi",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Device_to_hold_heads_during_Daguerreotype_exposure.JPG",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-talbot-latticed-window-1835.jpg",
+    "title": "Window in the South Gallery of Lacock Abbey made from the oldest photographic negative in existence.",
+    "author": "William Fox Talbot (1800-1877)",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latticed_window_at_lacock_abbey_1835.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-talbot-open-door-1844.jpg",
+    "title": "Photograph; Photographs",
+    "author": "William Henry Fox Talbot",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Open_Door_MET_DP148629.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-talbot-haystack-1844.jpg",
+    "title": "William Henry Fox Talbot, The Haystack, 1844. From the online collections of the National Gallery of Canada.",
+    "author": "William Henry Fox Talbot",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot,_The_Haystack,_1844.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-atkins-dictyota.jpg",
+    "title": "A photogram of Algae, made by Anna Atkins as part of her 1843 book, Photographs of British Algae: Cyanotype Impressions, the first book composed entirely of pho",
+    "author": "Atkins, Anna, 1799-1871",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_algae_cyanotype.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-atkins-ferns-nga.jpg",
+    "title": "Anna Atkins, Ferns. Specimen of Cyanotype, 1840s, NGA 136477",
+    "author": "Anna Atkins",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Atkins,_Ferns._Specimen_of_Cyanotype,_1840s,_NGA_136477.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-gericault-epsom-derby-1821.jpg",
+    "title": "Théodore Géricault - The Epsom Derby - WGA08637",
+    "author": "Théodore Géricault",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_G%C3%A9ricault_-_The_Epsom_Derby_-_WGA08637.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-muybridge-palo-alto-track-1879.jpg",
+    "title": "General view of experiment track, background and cameras. Plate F, 1879, from The Attitudes of Animals in Motion, 1881",
+    "author": "Eadweard Muybridge",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muybridge_%E2%80%93_General_view_of_experiment_track,_background_and_cameras_(1881).png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-muybridge-zoopraxiscope.jpg",
+    "title": "Muybridge's zoopraxiscope and disc",
+    "author": "Zoopraxiscope",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muybridge%27s_zoopraxiscope_and_disc.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-kodak-1888-cutaway.jpg",
+    "title": "Cutaway front view of first Kodak camera",
+    "author": "Unknown authorUnknown author",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cutaway_front_view_of_first_Kodak_camera.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/ext-kodak-ad-1889.jpg",
+    "title": "You press the button, we do the rest (Kodak)",
+    "author": "Unknown artistUnknown artist",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:You_press_the_button,_we_do_the_rest_(Kodak).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-a/talbot-library-scene.jpg",
+    "title": "A Scene in a Library",
+    "author": "William Henry Fox Talbot · Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/283066",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "history-b/emir.jpg",
+    "title": "The Emir of Bukhara, 1911 (digital colour rendering)",
+    "author": "Sergei Mikhailovich Prokudin-Gorskii · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-19.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/emir-exposures.jpg",
+    "title": "Rgb-compose-Alim Khan",
+    "author": "Sergei Mikhailovich Prokudin-Gorskii · Library of Congress · 合成与对照排版：C-M",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rgb-compose-Alim_Khan.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/river.jpg",
+    "title": "On the Karolitskhali River (LC-DIG-ppmsc-03991)",
+    "author": "摄影者未详 · Sergei Mikhailovich Prokudin-Gorskii Collection · 数字合成：Walter Frankhauser / WalterStudio，Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prokudin-Gorskii-12.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/nipomo.jpg",
+    "title": "Migrant Mother, Nipomo, California (LC-DIG-fsa-8b29516)",
+    "author": "Dorothea Lange · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/nipomo-family.jpg",
+    "title": "Migrant Mother sequence by Dorothea Lange (LC-DIG-fsa-8b29525)",
+    "author": "Dorothea Lange · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Migrant_Mother_sequence_by_Dorothea_Lange,_8b29525u.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/nipomo-tent.jpg",
+    "title": "Migrant Mother, alternative version (LC-DIG-fsa-8b29523)",
+    "author": "Dorothea Lange · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Migrant_Mother,_alternative_version_(LOC_fsa.8b29523).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/m3-lens.jpg",
+    "title": "Camera Porn - Leica M3",
+    "author": "VaMedia",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_Porn_-_Leica_M3_(16921036796).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/m3-summicron.jpg",
+    "title": "Leica M3 with Summicron-M 50mm F2 by Pcs34560 20090218",
+    "author": "Pcs34560（日本語版 Wikipedia）",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leica_M3_with_Summicron-M_50mm_F2_by_Pcs34560_20090218.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/m3-body.jpg",
+    "title": "Leica M3 camera with 50mm F2 lens by Pcs34560 20100211",
+    "author": "Pcs34560（日本語版 Wikipedia）",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leica_M3_camera_with_50mm_F2_lens_by_Pcs34560_20100211.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/sx70.jpg",
+    "title": "Polaroid SX-70",
+    "author": "Thomas Backa",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_(4462345243).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/sx70-mit.jpg",
+    "title": "Polaroid SX-70 Land Camera, MIT Museum (DSC03773)",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera_-_MIT_Museum_-_DSC03773.JPG",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/sx70-london.jpg",
+    "title": "Polaroid SX-70 Land Camera, 1972, Design Museum, London (DSC01627)",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera,_designed_by_Henry_Dreyfuss,_manufactured_by_Polaroid,_1972_-_Design_Museum,_Kensington_-_London_-_DSC01627.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/dcs-1991.jpg",
+    "title": "Early digital!",
+    "author": "John（Flickr：13227526@N00）",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Early_digital!.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/dcs-760.jpg",
+    "title": "Kodak DCS 760 1912",
+    "author": "Ashley Pomeroy",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodak_DCS_760_1912.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/dcs-foale.jpg",
+    "title": "Foale Kodak (ISS008-E-20610)",
+    "author": "NASA",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foale_Kodak.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/centaurus-combined.jpg",
+    "title": "Centaurus A (MIRI + NIRCam image)",
+    "author": "NASA, ESA, CSA, STScI. Image Processing: A. Pagan (STScI), J. Depasquale (STScI), M. Garcia Marin (ESA Office at STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2615b/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/centaurus-nircam.jpg",
+    "title": "Centaurus A (NIRCam image)",
+    "author": "NASA, ESA, CSA, STScI. Image Processing: A. Pagan (STScI), J. Depasquale (STScI), M. Garcia Marin (ESA Office at STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2615e/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/centaurus-miri.jpg",
+    "title": "Centaurus A (MIRI image)",
+    "author": "NASA, ESA, CSA, STScI. Image Processing: A. Pagan (STScI), J. Depasquale (STScI), M. Garcia Marin (ESA Office at STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2615a/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "history-b/prokudin-camera-diagram.png",
+    "title": "Схема работы фотоаппарата системы Мите-Бермполя",
+    "author": "Scream13",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prokudin-Gorski-Camera-ru.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/additive-color-rgb.png",
+    "title": "This image demonstrates the principle of additive color mixing, and is not meant as an exhibition of any particular color space. Original by Mike Horvath.",
+    "author": "SharkD at English Wikipedia Later versions were uploaded by Jacobolus at en.wikipedia.",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AdditiveColor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/bayer-pattern-sensor.png",
+    "title": "A Bayer pattern on a sensor in isometric perspective/projection",
+    "author": "en:User:Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern_on_sensor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/lange-graflex-1936.jpg",
+    "title": "Dorothea Lange, Resettlement Administration photographer, in California. The car is a w:Ford Model V8 (more exactly, this one is Model 40). The camera is a Graf",
+    "author": "Rondal Partridge",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange_1936.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/lange-migrant-mother-sequence.jpg",
+    "title": "Destitute pea pickers in California. Mother of seven children. Age thirty-two. en:Nipomo, California In the 1930s, the FSA employed several photographers to doc",
+    "author": "Dorothea Lange",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence_Owens_Thompson_montage_by_Dorothea_Lange.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/rangefinder-mechanism.png",
+    "title": "레인지파인더 카메라 원리",
+    "author": "Jjw",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangefinder_Camera_Mechanism.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/rangefinder-focusing-patch.png",
+    "title": "Diagram of the coupled rangefinder in the Mamiya-6 IVB folding camera: out of focus, the subject shows twice in the bright central patch; in focus, the two imag",
+    "author": "Lprakash450",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamiya-6_IVB_-_Rangefinder_focusing_diagram.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/sx70-slr-optical-path.png",
+    "title": "Polaroid SX-70 camera SLR viewfinder light path: above - viewing mode; bottom taking mode. 1 - fixed mirror; 2 - film cassette; 3 - taking lens; 4 - viewfinder ",
+    "author": "Runner1616",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_SLR_finder.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/sx70-land-camera-profile.jpg",
+    "title": "Instant camera. All the limitations of Land Camera print size but a true SLR. Film is no longer available.",
+    "author": "Robert Taylor from Stirling, ON, Canada",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera_0428_(4460728894).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/nikon-f3-donor.jpg",
+    "title": "Nikon F3 + Nikon Motor Drive + Nikkor 50mm F1.4 lens",
+    "author": "Robert Freiberger from Union City, CA, USA",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_F3_%2B_Nikon_Motor_Drive_%2B_Nikkor_50mm_F1.4_lens.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/compactflash-8mb.jpg",
+    "title": "SanDisk CompactFlash card 8MB for Nikon",
+    "author": "Threecharlie",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanDisk_CompactFlash_card_8MB_for_Nikon.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/centaurus-a-visible-eso.jpg",
+    "title": "An area, north-west of the centre of Centaurus A with a detailed view of the dust lane and clusters of luminous blue stars. The normal version of this photo ret",
+    "author": "ESO",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centaurus_A_(NGC_5128).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/jwst-primary-mirror-selfie.png",
+    "title": "This “selfie” was created using a specialized pupil imaging lens inside of the NIRCam instrument that was designed to take images of the primary mirror segments",
+    "author": "NASA",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JWST_Primary_Mirror_Selfie.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/centaurus-a-annotated-key.jpg",
+    "title": "Centaurus A annotated key (weic2615g)",
+    "author": "ESA/Webb, NASA & CSA",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2615g/",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "history-b/maxwell-tartan-ribbon.jpg",
+    "title": "Tartan Ribbon",
+    "author": "Thomas Sutton / James Clerk Maxwell",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tartan_Ribbon.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "history-b/sasson-prototype-1975.jpg",
+    "title": "Kodak Sasson prototype illustration",
+    "author": "Bertrand Labévue",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodak_Sasson_BL.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "reader/01-1.jpg",
+    "title": "Alone in Tokyo VI",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_VI_(50318810096).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/01-2.jpg",
+    "title": "Belt Railway, Chicago (LC 2017878081)",
+    "author": "Jack Delano · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belt_Railway,_looking_toward_the_west_yard_of_clearing_yard,_taken_from_bridge_of_the_hump,_Chicago,_Ill._LCCN2017878081.tif",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/02-1.jpg",
+    "title": "Light Speed",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_Speed_(12829080103).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/02-2.jpg",
+    "title": "A welder at Proviso yard (LC 2017877987)",
+    "author": "Jack Delano · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_welder_who_works_in_the_round-house_at_the_Chicago_and_Northwestern_Railroad%27s_Proviso_yard_LCCN2017877987.tif",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/03-1.jpg",
+    "title": "Chef",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chef_(13936895462).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/03-2.jpg",
+    "title": "Commute",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commute_(14576686497).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/04-1.jpg",
+    "title": "Chess",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chess_(230416692).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/04-2.jpg",
+    "title": "Caterpillar",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caterpillar_(4874188049).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/05-1.jpg",
+    "title": "Autumn in Tokyo",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_in_Tokyo_(53343600743).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/05-2.jpg",
+    "title": "Jelly Fish",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelly_Fish_(509047264).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/06-1.jpg",
+    "title": "A friend.",
+    "author": "Ishan @seefromthesky",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_friend._(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/06-2.jpg",
+    "title": "A groom with boutonniere",
+    "author": "Mélanie Villeneuve",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_groom_with_boutonniere_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/07-1.jpg",
+    "title": "Dust and Light",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_and_Light_(3331970505).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/07-2.jpg",
+    "title": "A bunch of grapes on a vine",
+    "author": "Ian Schneider",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bunch_of_grapes_on_a_vine.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/08-1.jpg",
+    "title": "Lange 1 Moon Phase",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange_1_Moon_Phase_(50386634128).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/08-2.jpg",
+    "title": "Blue Reflection",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Reflection_(8646281415).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/09-1.jpg",
+    "title": "Alone in Tokyo I",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_I_(33884915418).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/09-2.jpg",
+    "title": "Light Rain in Tokyo",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_Rain_in_Tokyo_(53387212243).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/10-1.jpg",
+    "title": "Hasselblad 120 film camera",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasselblad_120_film_camera.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/10-2.jpg",
+    "title": "Alone in Tokyo III",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_III_(47956673191).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/11-1.jpg",
+    "title": "2taxis@NYC",
+    "author": "Andrew Ruiz",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2taxis@NYC.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/11-2.jpg",
+    "title": "Last Step",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Step_(52893763283).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/12-1.jpg",
+    "title": "30 St Mary Axe (The Gherkin), London, United Kingdom",
+    "author": "Samuel Zeller",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_(The_Gherkin),_London,_United_Kingdom_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/12-2.jpg",
+    "title": "A Corner of the Tate Modern",
+    "author": "Sophie Keen",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Corner_of_the_Tate_Modern_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/13-1.jpg",
+    "title": "A Fox, 2016-06-02",
+    "author": "A Fox",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Fox_2016-06-02_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/13-2.jpg",
+    "title": "Music – A Sequence of Ten Cloud Photographs, No. 1",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Music_%E2%80%93_A_Sequence_of_Ten_Cloud_Photographs,_No._1_MET_DP232913.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/14-1.jpg",
+    "title": "A girl on a balcony",
+    "author": "Timon Studler",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_girl_on_a_balcony_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/14-2.jpg",
+    "title": "Colors",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colors_(235168556).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/15-1.jpg",
+    "title": "15th street stop",
+    "author": "Joren Frielink",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:15th_street_stop_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/15-2.jpg",
+    "title": "'Friendship alleys' in Yazd, Iran.",
+    "author": "Sander van Dijk",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Friendship_alleys%27_in_Yazd,_Iran._(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/16-1.jpg",
+    "title": "Georgia O'Keeffe – Hands and Thimble",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Georgia_O%27Keeffe_%E2%80%93_Hands_and_Thimble_MET_DP235214.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/16-2.jpg",
+    "title": "Katherine Dudley",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katherine_Dudley_MET_DP219125.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/17-1.jpg",
+    "title": "Framed",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Framed_(26306042520).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/17-2.jpg",
+    "title": "Alone in Tokyo",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_(54145282749).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/18-1.jpg",
+    "title": "Golden Fog",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Fog_(18232447703).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/18-2.jpg",
+    "title": "Golden Gate Sunset",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Sunset_(6119692930).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/19-1.jpg",
+    "title": "Golden Gate Fog",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Fog_-_Flickr_-_romainguy.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/19-2.jpg",
+    "title": "An Icy Night",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Icy_Night_MET_DP244496.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/20-1.jpg",
+    "title": "Gorilla in Tokyo Zoo",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorilla_in_Tokyo_Zoo_(4583595392).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/20-2.jpg",
+    "title": "Lemur",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemur_(3825818936).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/21-1.jpg",
+    "title": "From My Window at An American Place, North",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/21-2.jpg",
+    "title": "From My Window at An American Place, Southwest",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_An_American_Place,_Southwest_MET_DP233002.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/22-1.jpg",
+    "title": "Alone in Tokyo IV",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_IV_(48906607643).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/22-2.jpg",
+    "title": "Alone in Tokyo VII",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_VII_(50802076131).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/22-3.jpg",
+    "title": "Alone in Tokyo VIII",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_in_Tokyo_VIII_(51381928620).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/23-1.jpg",
+    "title": "Headlines in the window of the Brockton Enterprise (LC 2017877354)",
+    "author": "Jack Delano · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Headlines_posted_in_street-corner_window_of_newspaper_off(ice)_(Brockton_Enterprise)_..._Brockton,_Mass._LCCN2017877354.tif",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/23-2.jpg",
+    "title": "Broke, baby sick, and car trouble!",
+    "author": "Dorothea Lange · Library of Congress · 修复：Adam Cuerden",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broke,_baby_sick,_and_car_trouble!_-_Dorothea_Langes_photo_of_a_Missouri_family_of_five_in_the_vicinity_of_Tracy,_California.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/24-1.jpg",
+    "title": "360 Photo in Bookstore",
+    "author": "Pj Accetturo",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:360_Photo_in_Bookstore_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/24-2.jpg",
+    "title": "Cotton hoers near Clarksdale, Mississippi, 1937",
+    "author": "Dorothea Lange · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange_%22These_cotton_hoers_work_from_6_a.m._to_7_p.m._for_$1.00_near_Clarksdale,_Mississippi,_June-July_1937.%22.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/25-1.jpg",
+    "title": "A black forest walk",
+    "author": "Nicolas Picard",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_black_forest_walk_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/25-2.jpg",
+    "title": "A cabin among the snowy forest",
+    "author": "Gérôme Bruneau",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cabin_among_the_snowy_forest_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/26-1.jpg",
+    "title": "Dotonbori",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dotonbori_(53067359216).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/26-2.jpg",
+    "title": "A Fresh Healthy Snack",
+    "author": "Jez Timms",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Fresh_Healthy_Snack_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/27-1.jpg",
+    "title": "The Hand of Man",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hand_of_Man_MET_DP144537.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/27-2.jpg",
+    "title": "Songs of the Sky",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songs_of_the_Sky_MET_DP232915.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/28-1.jpg",
+    "title": "A beach in Sydney, Australia",
+    "author": "Annie Spratt",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_beach_in_Sydney,_Australia.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/28-2.jpg",
+    "title": "Rain Drops",
+    "author": "Alfred Stieglitz · The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_Drops_MET_DP165969.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/29-1.jpg",
+    "title": "Fitzgerald Streaks",
+    "author": "Romain Guy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzgerald_Streaks_(6158020410).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/29-2.jpg",
+    "title": "A la Biche, rue Geoffroy St Hilaire 35",
+    "author": "Eugène Atget · Bibliothèque nationale de France",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_la_Biche,_rue_Geoffroy_St_Hilaire_35_-_btv1b105070153.jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/30-1.jpg",
+    "title": "204 Rue du Chateau des Rentiers",
+    "author": "Eugène Atget · Bibliothèque nationale de France",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:204_Rue_du_Chateau_des_Rentiers_-_btv1b105178464_(1_of_2).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/30-2.jpg",
+    "title": "12 Rue Quincampoix",
+    "author": "Eugène Atget · Bibliothèque nationale de France",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_Rue_Quincampoix_-_btv1b105173378_(1_of_2).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "reader/01-3-zone-system.png",
+    "title": "Zone system, Eleven-Step Gradation",
+    "author": "Telrúnya",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zone_system_Eleven-Step_Gradation.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/01-4-underexposed-histogram.jpg",
+    "title": "An underexposed image histogram.",
+    "author": "Adobe Systems",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Underexposed_histogram.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/01-5-gray-card.jpg",
+    "title": "6,6'-dibromoindigo (the main component of Tyrian purple) photographed against 18% gray card and color control patches from my antique color dataguide.",
+    "author": "Brochis at English Wikipedia",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyrian_purple_on_grayscale.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/02-3-fps-diagram.gif",
+    "title": "Diagram of focal plane shutter, slow shutter speed.",
+    "author": "Ziggur at English Wikipedia",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FPS_diagram_1.gif",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/02-5-waterfall-shutter.gif",
+    "title": "In photographs, the camera shutter speed can have a dramatic effect on the appearance of moving objects.",
+    "author": "Gregory F. Maxwell gmaxwell@gmail.com> PGP:0xB0413BFA",
+    "license": "GFDL 1.2",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shutter_speed_waterfall.gif",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/02-4-gull-panning.jpg",
+    "title": "This photo demonstrates panning in photography. The camera deliberately tracks the trajectory of a moving subject. This creates a motion blur, usually streaky o",
+    "author": "Digitura",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gull_panning.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/03-3-pdaf-diagram.png",
+    "title": "Illustration of autofocus using phase detection. In each figure, the purple circle represents the object to be focused on, the red and green lines represent lig",
+    "author": "Cmglee",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autofocus_phase_detection.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/03-4-focus-screen.jpg",
+    "title": "Image seen through the viewfinder of a SLR camera, showing the split-screen and prism ring of the focusing screen, out of focus.",
+    "author": "Shieldforyoureyes Dave Fischer",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Focus-screen-1.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/04-4-coc-diagram.png",
+    "title": "Diagram showing circles of confusion for point source too close, in focus, and too far, vectorised by cmglee.",
+    "author": "Original: Goliardico Vector: cmglee",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circles_of_confusion_lens_diagram.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/04-3-aperture-diagram.png",
+    "title": "SVG image showing decreasing aperture sizes.",
+    "author": "Cbuckley at English Wikipedia / Later versions were uploaded by Dicklyon at en.wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aperture_diagram.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/04-5-dof-illustration.png",
+    "title": "Effect of aperture on blur and DOF. The points in focus (2) project points onto the image plane (5), but points at different distances (1 and 3) project blurred",
+    "author": "Diaphragm.svg derivative work: BenFrantzDale",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depth_of_field_illustration.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/04-6-hyperfocal-lens.jpg",
+    "title": "Minolta 100-300mm zoom lens, showing lines indicating the depth of field for various f/stops as the lens is extended. It is set at the hyperfocal distance for f",
+    "author": "Jud McCranie",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minolta_100-300_at_hyperfocal_distance_(cropped_to_depth_of_field_curves).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/05-5-photodiode.jpg",
+    "title": "Photodiode close-up. The iridescent square blue center is the active area of the part. Tiny bond wires connect the chip to the package's leads; these bond wires",
+    "author": "John Maushammer, took this picture on Aug 2, 2006. (user Morcheeba)",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photodiode-closeup.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/05-3-shot-noise.png",
+    "title": "an example of a gray-scale image made of pure Gaussian noise. I created it with the following Matlab/Octave code: %width of output image w=512; %number of photo",
+    "author": "Alessio Damato",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image_shot_noise_example.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/05-4-bayer-pattern.png",
+    "title": "A Bayer pattern on a sensor in isometric perspective/projection",
+    "author": "en:User:Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern_on_sensor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/06-3-umbra-penumbra.png",
+    "title": "Diagram of umbra, penumbra and antumbra in a two-body system.",
+    "author": "Qarnos",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_of_umbra,_penumbra_%26_antumbra_ml.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/06-4-rembrandt-setup.png",
+    "title": "Rembrandt Lighting Setup in Photography. Spanish.",
+    "author": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Lighting_Setup_-_ESP.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/06-5-rembrandt-portrait.jpg",
+    "title": "Rembrandt Lighting in Portrait lighting workshop by myself in 23 March 2013 in Tabriz.",
+    "author": "Jacopo188",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Lighting.JPG",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/07-3-silhouette-backlight.jpg",
+    "title": "The Victory figure atop the Dewey Monument in Union Square, San Franciso.",
+    "author": "Peter Kaminski from Southern California, USA",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victory_in_Silhouette_-_Flickr_-_Peter_Kaminski.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/07-4-fill-flash-comparison.jpg",
+    "title": "Images with and without fill flash. Modified to remove German text by the original uploader.",
+    "author": "MiZe",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fill_flash.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/08-3-specular-diffuse.png",
+    "title": "Specular and diffuse reflection",
+    "author": "Ant Beck",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Specular_And_Diffuse_Reflection.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/08-4-brewster-angle.png",
+    "title": "Polarization due to reflection in air-glass interface at Brewster's angle condition",
+    "author": "Sobarwiki",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brewster%27s_angle_polarization.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/08-5-cpl-glass-case.jpg",
+    "title": "Came across plato, aristoteles, and socrates in the louvre, which was nice, since i was just reading zen and the art of motorcycle maintenance. some light from ",
+    "author": "mararie",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louvre_Plato,_Aristoteles,_Socrates.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/09-3-kelvin-blackbody.png",
+    "title": "Color emitted by a black body on a linear scale from 800 kelvins to 12200 kelvins, given by Planck's Law, assuming a monitor properly calibrated to sRGB color s",
+    "author": "Bhutajata",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Color_temperature_black_body_800-12200K.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/09-4-lamp-color-temp.png",
+    "title": "Comparison of a standard 60 watt (W) frosted incandescent lamp with a color temperature of approximately 2700 kelvin (K), a 13 W 3500 K compact fluorescent lamp",
+    "author": "Yerocus",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incand-3500-5500-color-temp-comparison.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/09-5-gray-card-wb.jpg",
+    "title": "Using a gray card to set the white balance properly.",
+    "author": "Ansgar Koreng",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray_card_in_use,_160906,_ako.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/10-3-inverse-square.png",
+    "title": "My second attempt at illustrating the Inverse Square Law. S represents an ideal source of electromagnetic radiation and A represents an arbitrary segment of the",
+    "author": "Borb (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inverse_square_law.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/10-5-fill-flash-outdoor.jpg",
+    "title": "Images with and without fill flash. Modified to remove German text by the original uploader.",
+    "author": "MiZe",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fill_flash.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/10-4-bounce-flash-head.jpg",
+    "title": "Sony's Quick Shift Bounce mechanism for flashes allows tilting flash head not only up and down, but also left and right, making flashgun usable when shooting ve",
+    "author": "SkywalkerPL",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quick_Shift_Bounce_of_Sony_HVL-58AM.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/11-3-focal-length-comparison.jpg",
+    "title": "How changing the shooting point along with changing of focal length affects photograph composition. One subject remains the same size, while the other changes s",
+    "author": "Jcbrooks",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Focal_length.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/11-4-dolly-zoom-sim.gif",
+    "title": "This computer simulation shows how adjusting a camera's distance and focal length (while keeping the object in frame) can introduce distortions (called foreshor",
+    "author": "SharkD",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_focal_length_distance.gif",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/12-3-bashford-shift.jpg",
+    "title": "Three photos of the 1858 Robert M. Bashford House Madison, Dane County, Wisconsin, placed on the National Register of Historic Places in 1973. In the first phot",
+    "author": "Motorrad-67 (talk)",
+    "license": "Attribution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bashford_views_-_perspective_control.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/12-4-canon-tse-24mm.jpg",
+    "title": "Canon TS-E 24mm f/3.5L II lens, with its hood in place.",
+    "author": "Charles Lanteigne",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_TS-E_24mm_f3.5L_II.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/12-5-marie-elisabeth-shift.jpg",
+    "title": "Marie-Elisabeth-Lüders-Haus, Berlin-Mitte (Stephan Braunfels, 2003), west façade facing the River Spree at blue hour. View through the circular window into the ",
+    "author": "Tuxyso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie-Elisabeth-L%C3%BCders-Haus-Blaue-Stunde-2026.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/13-4-monk-by-the-sea.jpg",
+    "title": "The Monk by the Sea",
+    "author": "Caspar David Friedrich",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_M%C3%B6nch_am_Meer_(Caspar_David_Friedrich)-WUS03183.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/13-3-rule-of-thirds.jpg",
+    "title": "A illustration depicting a compositional arrangement using the 'rule of thirds'",
+    "author": "No machine-readable author provided. Clngre~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rule_of_thirds.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/14-4-wanderer-sea-of-fog.jpg",
+    "title": "The hiker stands as a back figure in the center of the composition. He looks down on an almost impenetrable sea of ​​fog in the midst of a rocky landscape - a m",
+    "author": "Caspar David Friedrich",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/14-3-simultaneous-contrast.png",
+    "title": "Demonstration of simultaneous contrast. The two inner grey rectangles are exactly the same shade, but the bottom one can appear to be darker because it is surro",
+    "author": "This hand-written SVG version by Qef Original bitmap version by English Wikipedia user Xanzzibar Based on a similar bitmap image by K. P. Miyapuram",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simultaneous_Contrast.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/15-3-one-point-perspective.png",
+    "title": "Demonstration of 1-point perspective drawing. This drawing has a single vanishing point. The perspective lines are shown over the drawing.",
+    "author": "Braindrain0000",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_point_perspective.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/15-4-humayuns-tomb-lines.jpg",
+    "title": "This is a photo of ASI monument number",
+    "author": "Nishalpradhan999",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humayun%27sTombDelhi.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/16-3-migrant-mother.jpg",
+    "title": "Portrait shows Florence Thompson with several of her children in a photograph known as \"Migrant Mother\". The Library of Congress caption reads: \"Destitute pea p",
+    "author": "Dorothea Lange",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/16-4-lewis-hine-school.jpg",
+    "title": "Colored School at Anthoston. Census 27, enrollment 12, attendance 7. Teacher expects 19 to be enrolled after work is over. \"Tobacco keeps them out and they are ",
+    "author": "Lewis Hine",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_Colored_school_at_Anthoston,_Kentucky,_1916.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/17-3-dof-scale.jpg",
+    "title": "en:Depth of field scale with lines for different apertures at different focal lengths on a Canon FD telezoom 70-210 mm f3.5-4.5, which is mounted on an SLR came",
+    "author": "Karl Thomas Moore",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depth_of_field_scale_with_lines_for_different_apertures_on_Canon_FD_telezoom_70-210_mm.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/17-4-lens-aperture-side.jpg",
+    "title": "Lens aperture side",
+    "author": "Wikimedia Commons contributors",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_aperture_side.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/18-3-smoky-mountains.jpg",
+    "title": "The photo was taken at 7:50 p.m. EST on April 7, 2007 at the Cliff Tops on Mount Le Conte, in the Great Smoky Mountains of Sevier County, Tennessee, USA.",
+    "author": "Aviator31",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clifftops4-7-07.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/18-4-crete-aerial-perspective.jpg",
+    "title": "Aerial perspective after sunset behind the Matala cliff in the western mountains of Crete",
+    "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_perspective_after_sunset_behind_the_Matala_cliff_in_the_western_mountains_of_Crete_(14068131746).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/18-5-ansel-adams-tetons.jpg",
+    "title": "Ansel Adams The Tetons and the Snake River (1942) Grand Teton National Park, Wyoming. National Archives and Records Administration, Records of the National Park",
+    "author": "Ansel Adams",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/19-3-twilight-diagram.png",
+    "title": "The three types of twilight and their measurements. The Sun is drawn to scale (with a diameter of 32 arcminutes [0.53°]).[1]",
+    "author": "Twilight subcategories.svg: TWCarlson this file: Furfur",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twilight_subcategories_de.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/19-4-brooklyn-bridge-blue-hour.jpg",
+    "title": "English, Français, Español, Italiana, 日本語, 中國 This is a photo of the Brooklyn Bridge taken from Brooklyn Bridge Park. Downtown Manhattan and Freedom Tower can b",
+    "author": "John Cunniff from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge,_Downtown_Manhattan,_and_Freedom_Tower,_blue_hour_(20007101110).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/20-3-brewster-angle.png",
+    "title": "Polarization due to reflection in air-glass interface at Brewster's angle condition",
+    "author": "Sobarwiki",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brewster%27s_angle_polarization.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/20-4-polfilter-no.jpg",
+    "title": "An Image without polarizer. (See File:Polfilter falsch.jpg for false and File:Polfilter richtig.jpg for right adjusted polarizer)",
+    "author": "Florian Lindner",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polfilter_ohne.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/20-5-polfilter-yes.jpg",
+    "title": "An Image with right adjusted polarizer. (See File:Polfilter falsch.jpg for false adjusted polarizer. File:Polfilter ohne.jpg shows the scene without polarizer.)",
+    "author": "Florian Lindner",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polfilter_richtig.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/21-3-monet-rouen-sunlight.jpg",
+    "title": "Claude Monet - Rouen Cathedral, West Façade, Sunlight - Google Art Project",
+    "author": "Claude Monet",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral,_West_Fa%C3%A7ade,_Sunlight_-_Google_Art_Project.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/21-4-monet-rouen-overcast.jpg",
+    "title": "Claude Monet - Rouen Cathedral, West Façade - Google Art Project",
+    "author": "Claude Monet",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral,_West_Fa%C3%A7ade_-_Google_Art_Project.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/21-5-stieglitz-equivalents.jpg",
+    "title": "Photograph; Photographs",
+    "author": "Alfred Stieglitz",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Equivalents_MET_DP232914.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/22-4-kuleshov-effect.jpg",
+    "title": "Efecto Kuleshov",
+    "author": "Mikelochoteco",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuleshov_effect.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/22-5-walker-evans-roadside.jpg",
+    "title": "TITLE: Roadside stand near Birmingham, Alabama CALL NUMBER: LC-USF342- 008253 [P&P] REPRODUCTION NUMBER: LC-DIG-fsa-8c52874 (digital file from dup. neg.) LC-DIG",
+    "author": "Walker Evans",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roadside_stand_near_Birmingham,_Alabama.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/23-3-delano-brockton-store.jpg",
+    "title": "Title: Brockton, Mass., Dec. 1940, second-hand plumbing store Abstract/medium: 1 slide : color.",
+    "author": "Jack Delano",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brockton,_Mass.,_Dec._1940,_second-hand_plumbing_store_LCCN2017877353.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/23-4-lange-migrant-mother.jpg",
+    "title": "Portrait shows Florence Thompson with several of her children in a photograph known as \"Migrant Mother\". The Library of Congress caption reads: \"Destitute pea p",
+    "author": "Dorothea Lange",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/24-3-street-vendor.jpg",
+    "title": "Street vendor in Natunpally, SONARPUR, Kolkata 150",
+    "author": "Kumar_Mangal_Roy",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_photography.jpeg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/24-4-atget-street-musicians.jpg",
+    "title": "Organ-grinder, Paris.",
+    "author": "Eugène Atget",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Street_Musicians,_1898%E2%80%9399.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/25-3-contact-sheet-art.jpg",
+    "title": "Namaka, black and white portrait made by contact sheet art photography, where the frames of a Contact print combine to produce a larger image. The contract shee",
+    "author": "Alexandre Dulaunoy",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namaka_-_Contact_sheet_art_photography.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/25-4-evans-washstand.jpg",
+    "title": "TITLE: Washstand in the dog run of Floyd Burroughs' cabin. Hale County, Alabama CALL NUMBER: LC-USF342- 008132-A [P&P] REPRODUCTION NUMBER: LC-USF342-T01-008132",
+    "author": "Walker Evans",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washstand_in_the_dog_run_of_Floyd_Burroughs%27_cabin._Hale_County,_Alabama.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/26-3-bayer-sensor.png",
+    "title": "A Bayer pattern on a sensor in isometric perspective/projection",
+    "author": "en:User:Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern_on_sensor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/26-4-bayer-profile.png",
+    "title": "Profile/cross-section of a Bayer filter",
+    "author": "Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern_on_sensor_profile.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/26-5-demosaicing-artifacts.png",
+    "title": "Demosaicing artifacts on lady's hair: 1. Color fringe (SilkyPix Devepoler Studio). 2. Too aggressive pure white (#FFFFFF) usage (Canon PowerShot A610 in-camera)",
+    "author": "No machine-readable author provided. Mercury13 assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demosaicing_artifacts.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/27-3-curves-none.png",
+    "title": "Illustration of the curves dialog in the Gimp",
+    "author": "Magnus Lewan",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curves_none_applied.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/27-5-histogram-skewed.png",
+    "title": "Histogram skewed to the right (positive skew), with the long tail on the right. The bars are the expected counts for 1,000 observations from a gamma distributio",
+    "author": "Derek Jansen",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Histogram_shape_-_skewed_right.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/27-4-curves-red.png",
+    "title": "Illustration of the curves dialog in the Gimp with red emphasized",
+    "author": "Magnus Lewan",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curves_red_applied.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/28-3-aspect-ratios.png",
+    "title": "Aspect ratios of various prominent rectangles compared to the Golden Ratio. Aspect ratio and the corresponding factor are indicated. Are shown from left to righ",
+    "author": "original german version Wolfgang Beyer, english version en:User:Joni2 en:User:Tobias Conradi, uploaded by Andreas -horn- Hornig",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspect_ratio_compare6.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/28-4-widescreen-formats.png",
+    "title": "Comparison of three common aspect ratios constrained by the screen diagonal size (the black circle). The shorter, wider box (blue) and middle box (green) are co",
+    "author": "No machine-readable author provided. Ysangkok assumed (based on copyright claims).",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WideScreenFormats_Breitbildformate.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/28-5-dpi-ppi.png",
+    "title": "Conceptual comparison of pixels per inch and dots per inch.",
+    "author": "Wapcaplet, improved anonymously (2014)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DPI_and_PPI.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/29-4-additive-rgb.png",
+    "title": "This image demonstrates the principle of additive color mixing, and is not meant as an exhibition of any particular color space. Original by Mike Horvath.",
+    "author": "SharkD at English Wikipedia Later versions were uploaded by Jacobolus at en.wikipedia.",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AdditiveColor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/29-5-subtractive-cmyk.png",
+    "title": "This image demonstrates the principle of subtractive color mixing, and is meant also as an exhibition of the CMYK color space. Original by Mike Horvath. New ver",
+    "author": "SharkD",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMYK_subtractive_color_mixing.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/29-6-colorchecker.jpg",
+    "title": "a Gretag–Macbeth ColorChecker color chart being held in a photographic portrait setting",
+    "author": "Richard F. Lyon Subject:",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gretag-Macbeth_ColorChecker.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/29-3-cie-gamut.jpg",
+    "title": "This is a CIE 1931 chromaticity diagram, overlaid with outlines of the color gamuts of sRGB, DCI-P3, Rec2020, AdobeRGB, and ProPhoto. Actual colors are only sho",
+    "author": "Myndex",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIE1931xy_gamut_comparison_of_sRGB_P3_Rec2020.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/30-3-hard-drive.png",
+    "title": "Diagram of a computer hard disk drive",
+    "author": "Surachit",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hard_drive.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/30-4-mdisc-bluray.jpg",
+    "title": "Frontal view of an LG model WH14NS40 internal Blu-ray recorder. Front of drive has logos for Blu-ray Disc, M-DISC, and LG",
+    "author": "Hobart",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LG_WH14NS40.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/30-5-magnetic-tape.jpg",
+    "title": "Magnetic tape",
+    "author": "Mgoutsidou",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnetic_tape.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "reader/13-5-sugimoto-seascape.jpg",
+    "title": "Caribbean Sea, Jamaica",
+    "author": "Hiroshi Sugimoto",
+    "license": "See source",
+    "sourceUrl": "https://www.themodern.org/exhibition/hiroshi-sugimoto-end-time",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "reader/21-6-monet-haystacks.jpg",
+    "title": "Haystacks",
+    "author": "Claude Monet",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks_-_Google_Art_Project.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "reader/21-7-becher-water-towers.jpg",
+    "title": "Water Towers",
+    "author": "Bernd and Hilla Becher",
+    "license": "See source",
+    "sourceUrl": "https://smarthistory.org/becher-water-towers/",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "reader/22-6-frank-trolley.jpg",
+    "title": "Trolley — New Orleans",
+    "author": "Robert Frank",
+    "license": "See source",
+    "sourceUrl": "https://www.smithsonianmag.com/smart-news/remembering-photographer-robert-frank-who-exposed-alienation-and-heartbreak-american-culture-180973098/",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/ef.svg",
+    "title": "马达搬进镜筒以后 · 对焦动力",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://global.canon/zh/c-museum/history/eos30th-1.html",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/drive.svg",
+    "title": "老镜头接上转接环，还能自动对焦吗 · 镜头与转接环",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://download.nikonimglib.com/archive6/amgQQ00igi0U06sJjMP25JWC2H05/FTZ_CompatibleFmount_%28En%2911.pdf#page=2",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/flange.svg",
+    "title": "去掉反光镜，法兰距能缩短多少 · 安装距离",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.four-thirds.org/en/faq/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/xpan.svg",
+    "title": "XPan 如何在一卷胶片上拍两种画幅 · 片门与裁切",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.hasselblad.com/about/history/xpan/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/sync.svg",
+    "title": "徕卡 S3 为什么有两档闪光同步速度 · 闪光时机",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://leica-camera.com/en-AT/Company/Press-Centre/Press-Releases/2020/Press-Release-Leica-S3-Leica-Camera-delivers-the-latest-model-of-the-Leica-S-medium-format-system-to-retailers",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/reseau.svg",
+    "title": "月面照片上的小十字 · 离中心的距离",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/shift.svg",
+    "title": "像素位移：同一处为什么要拍四次 · 位移次序",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.ricoh-imaging.co.jp/english/support/man-pdf/k-1.pdf#page=72",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/layers.svg",
+    "title": "一台相机为什么有三种像素数 · 计算口径",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.sigma-global.com/en/support/download/dp2Quattro_Manual_en.pdf#page=134",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/mtf.svg",
+    "title": "读懂 MTF：从画面中心到边角 · 离像面中心",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/normal/af-s_dx_35mmf_18g/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/macro.svg",
+    "title": "微距摄影中的 1∶1 有多大 · 复制倍率",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://download.nikonimglib.com/archive7/3bGV300lR77o06A6lB990XGI9662/ZMC105_2.8VRSRG_%28En%2901.pdf#page=34",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/pupil.svg",
+    "title": "为什么画面边缘的光斑像猫眼 · 开口错位",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://lenspire.zeiss.com/photo/app/uploads/2022/02/technical-article-depth-of-field-and-bokeh.pdf#page=31",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/breath.svg",
+    "title": "对焦时，门框为什么会移动 · 画面状态",
+    "author": "《赴光》 · 摄影：Romain Guy",
+    "license": "原创图解 · 照片 CC0 1.0",
+    "sourceUrl": "https://helpguide.sony.net/ilc/2110/v1/zh-cn/contents/TP1000655215.html",
+    "retrievedAt": "2026-12-12",
+    "photoFile": "reader/17-1.jpg"
+  },
+  {
+    "file": "advanced/scan.svg",
+    "title": "滚动快门为什么会拍歪车门 · 首末行时间差",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://docs.baslerweb.com/electronic-shutter-types",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/alias.svg",
+    "title": "衬衫上的摩尔纹从哪儿来 · 原纹周期数",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.nikon.com/company/news/2012/0207_dslr_01/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/stack.svg",
+    "title": "景深合成为什么会漏掉一圈 · 相邻步幅",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://download.nikonimglib.com/archive3/O1LUC00Ehgk603S4Vcm47v4V3J84/D850_TG_Tips_%28En%2902.pdf#page=19",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/burst.svg",
+    "title": "连拍降噪：从一帧到十六帧 · 平均帧数",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://research.google/blog/hdr-low-light-and-high-dynamic-range-photography-in-the-google-camera-app/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/hole.svg",
+    "title": "没打孔的落选底片 · 按记录计数",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://tile.loc.gov/storage-services/master/pnp/ppbd/11500/11579.pdf#page=7",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/doctor.svg",
+    "title": "《乡村医生》里没刊出的那张照片 · 出诊包的位置",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.life.com/history/w-eugene-smiths-landmark-photo-essay-country-doctor/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/wire.svg",
+    "title": "一张航拍照片怎样传到二十五座城 · 刊发过程",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.ap.org/insights/ap-wirephotos-90th-anniversary/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/dots.svg",
+    "title": "黑墨怎样印出灰色 · 黑墨覆盖率",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.loc.gov/item/2017837886/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/earth.svg",
+    "title": "把《地出》转过九十度 · 选择朝向",
+    "author": "《赴光》 · 摄影：NASA / Bill Anders",
+    "license": "原创图解 · 照片 Public Domain",
+    "sourceUrl": "https://svs.gsfc.nasa.gov/4129/",
+    "retrievedAt": "2026-12-12",
+    "photoFile": "composition/anders-earthrise.jpg"
+  },
+  {
+    "file": "advanced/region.svg",
+    "title": "怎样准确引用一张照片的局部 · 区域请求",
+    "author": "《赴光》 · 摄影：Eugène Atget · BnF",
+    "license": "原创图解 · 照片 Public Domain",
+    "sourceUrl": "https://iiif.io/api/image/3.0/#41-region",
+    "retrievedAt": "2026-12-12",
+    "photoFile": "reader/30-1.jpg"
+  },
+  {
+    "file": "advanced/place.svg",
+    "title": "拍摄地点和画中地点有什么区别 · 查找地点",
+    "author": "《赴光》",
+    "license": "原创示意图",
+    "sourceUrl": "https://www.iptc.org/std/photometadata/documentation/userguide/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "advanced/alt.svg",
+    "title": "图片的替代文本该写什么 · 刊发情境",
+    "author": "《赴光》 · 摄影：Rukatrewa",
+    "license": "原创图解 · 照片 CC BY-SA 3.0",
+    "sourceUrl": "https://www.w3.org/WAI/tutorials/images/informative/",
+    "retrievedAt": "2026-12-12",
+    "photoFile": "advanced/dog-bell.jpg"
+  },
+  {
+    "file": "advanced/apollo-11.jpg",
+    "title": "阿波罗十一号 · AS11-39-5749 与 AS11-39-5750，同位置局部并排",
+    "author": "NASA / Lunar and Planetary Institute",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#5749",
+    "retrievedAt": "2026-12-12",
+    "imageUrls": [
+      "https://www.lpi.usra.edu/resources/apollo/images/print/AS11/39/5749.jpg",
+      "https://www.lpi.usra.edu/resources/apollo/images/print/AS11/39/5750.jpg"
+    ]
+  },
+  {
+    "file": "advanced/vachon-1126.jpg",
+    "title": "1126 M5 · 同一格打孔底片的负像与正像，国会图书馆研究报告图三",
+    "author": "John Vachon · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://tile.loc.gov/storage-services/master/pnp/ppbd/11500/11579.pdf#page=7",
+    "retrievedAt": "2026-12-12",
+    "catalogUrl": "https://www.loc.gov/item/2017717087/"
+  },
+  {
+    "file": "advanced/nytimes.jpg",
+    "title": "《纽约时报》制版部检查半色调底片 · LC-DIG-fsa-8d22683",
+    "author": "Marjory Collins · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/item/2017837886/",
+    "retrievedAt": "2026-12-12",
+    "imageUrl": "https://tile.loc.gov/storage-services/master/pnp/fsa/8d22000/8d22600/8d22683a.tif"
+  },
+  {
+    "file": "advanced/ef-contacts.jpg",
+    "title": "两支佳能 EOS 镜头的镜尾与电子触点",
+    "author": "Ashley Pomeroy",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_EF_Lens_Mounts_3955.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Canon EOS EF Lens Mounts 3955.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Canon_EOS_EF_Lens_Mounts_3955.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/nikon-ftz.jpg",
+    "title": "尼康 FTZ 转接环的 F 卡口一侧",
+    "author": "Phiarc",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_FTZ_F-mount_side.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Nikon FTZ F-mount side.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nikon_FTZ_F-mount_side.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/lumix-g1.jpg",
+    "title": "松下 Lumix DMC-G1 配适马 17–35 mm 镜头",
+    "author": "David Wright",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G1_and_Sigma_17-35mm.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Panasonic Lumix G1 and Sigma 17-35mm.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Panasonic_Lumix_G1_and_Sigma_17-35mm.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "advanced/xpan-45.jpg",
+    "title": "XPan 宽幅仰拍，两侧建筑之间露出一线蓝天",
+    "author": "Mark Towning",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_with_XPan.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Panoramic with XPan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Panoramic_with_XPan.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "advanced/zenit-shutter.jpg",
+    "title": "Zenit-4 的叶片快门，叶片之间露出星形开口",
+    "author": "Runner1616",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaf_SHUT_8603.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Leaf SHUT 8603.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Leaf_SHUT_8603.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/pentax-k1.jpg",
+    "title": "宾得 K-1 的背面与翻折屏，旁边放着一张色卡",
+    "author": "© Jörgens.Mi / Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pentax_K-1_jm56615.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Pentax K-1 jm56615.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Pentax_K-1_jm56615.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "advanced/dp2-quattro.jpg",
+    "title": "适马 dp2 Quattro 的机背与握柄",
+    "author": "TAKA@P.P.R.S",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigma_dp2_Quattro_01.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Sigma dp2 Quattro 01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sigma_dp2_Quattro_01.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "file": "advanced/nikkor-35.jpg",
+    "title": "尼康 AF-S DX NIKKOR 35mm f/1.8G 镜头与铭牌",
+    "author": "Ajepbah",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AF-S_DX_Nikkor_35mm_f_1.8G.upright_1.ajb.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "AF-S DX Nikkor 35mm f 1.8G.upright 1.ajb.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/AF-S_DX_Nikkor_35mm_f_1.8G.upright_1.ajb.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "advanced/string-lights.jpg",
+    "title": "灯串右侧的灯泡清晰，左侧的彩灯虚化成椭圆光斑",
+    "author": "David Geitgey Sierralupe",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lights_and_Bokeh_-_Flickr_-_dsgetch.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Lights and Bokeh - Flickr - dsgetch.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lights_and_Bokeh_-_Flickr_-_dsgetch.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "advanced/basel-bridge.jpg",
+    "title": "从巴塞尔公交车上拍摄的桥面，近处的栏杆和灯杆向右倾斜",
+    "author": "Keimzelle",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basel_auf_Johanniterbr%C3%BCcke_(rolling_shutter_effect).jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Basel auf Johanniterbrücke (rolling shutter effect).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Basel_auf_Johanniterbr%C3%BCcke_%28rolling_shutter_effect%29.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/moire.jpg",
+    "title": "蓝白条纹衬衫的两种呈现：波纹与细条纹",
+    "author": "Serych at cs.wikipedia",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirt_with_moir%C3%A9_caused_by_aliasing.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Shirt with moiré caused by aliasing.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Shirt_with_moir%C3%A9_caused_by_aliasing.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。"
+  },
+  {
+    "file": "advanced/shell-stack.jpg",
+    "title": "螺壳与蓝色玻璃针头，132 张照片合成，壳口经作者提亮",
+    "author": "Franz van Duns",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-04-11_-_Snail_shell_in_comparison_to_pinhead_-_DSG4160-1_(magnif._ratio_3.0x).jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "2021-04-11 - Snail shell in comparison to pinhead - DSG4160-1 (magnif. ratio 3.0x).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/2021-04-11_-_Snail_shell_in_comparison_to_pinhead_-_DSG4160-1_%28magnif._ratio_3.0x%29.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/princeton-chapel.jpg",
+    "title": "普林斯顿大学礼拜堂内景，拱廊、吊灯和远处的彩窗",
+    "author": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princeton_University_Chapel_NJ2.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Princeton University Chapel NJ2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Princeton_University_Chapel_NJ2.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "file": "advanced/canon-t80-ac.jpg",
+    "title": "佳能 T80 正面，AC 变焦镜头右侧凸出的部分容纳对焦马达",
+    "author": "Bertrand Labévue",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Canon_T80_SLR_camera_with_bulky_lens_body_housing_the_autofocus_motor.jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Front view of Canon T80 SLR camera with bulky lens body housing the autofocus motor.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Front_view_of_Canon_T80_SLR_camera_with_bulky_lens_body_housing_the_autofocus_motor.jpg",
+    "processing": "采用维基共享资源提供的 1280 像素宽版本，保留完整构图。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Front_view_of_Canon_T80_SLR_camera_with_bulky_lens_body_housing_the_autofocus_motor.jpg/1280px-Front_view_of_Canon_T80_SLR_camera_with_bulky_lens_body_housing_the_autofocus_motor.jpg"
+  },
+  {
+    "file": "advanced/eos-650.jpg",
+    "title": "佳能 EOS 650 装着 EF 35–70 mm f/3.5–4.5 变焦镜头",
+    "author": "Thomas Steiner",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_650.jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Canon EOS 650.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Canon_EOS_650.jpg",
+    "processing": "采用维基共享资源提供的 1280 像素宽版本，保留完整构图。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Canon_EOS_650.jpg/1280px-Canon_EOS_650.jpg"
+  },
+  {
+    "file": "advanced/nikon-d70-motor.jpg",
+    "title": "尼康 D70 系列的对焦马达和传动组件，齿轮从黑色支架中露出",
+    "author": "Daniel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_D70D70S_autofocus_AF_drive_motor.jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Nikon D70D70S autofocus AF drive motor.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Nikon_D70D70S_autofocus_AF_drive_motor.jpg",
+    "processing": "采用维基共享资源提供的 1280 像素宽版本，保留完整构图。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Nikon_D70D70S_autofocus_AF_drive_motor.jpg/1280px-Nikon_D70D70S_autofocus_AF_drive_motor.jpg"
+  },
+  {
+    "file": "advanced/xpan-body.jpg",
+    "title": "黑色哈苏 XPan 放在桌上，机顶右侧可见 XPan 字样",
+    "author": "Una Pan",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasselblad_Xpan.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Hasselblad Xpan.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hasselblad_Xpan.jpg",
+    "processing": "保留原图构图与尺寸，未作裁切。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "file": "advanced/leica-s3.jpg",
+    "title": "卸下镜头的徕卡 S3，反光镜里映出人影，下方是一排金色触点",
+    "author": "Kārlis Dambrāns",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leica_S3_in_Photokina_2018.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Leica S3 in Photokina 2018.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Leica_S3_in_Photokina_2018.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "advanced/worcester-flags.jpg",
+    "title": "同一根旗杆，左图旗面红白分明，右图旗面变成彩色碎影，杆顶的金球依旧清晰",
+    "author": "4300streetcar",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Worcester_Union_Station_seen_from_Union_Station_Parking_Garage_Pixel_shift.jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Worcester Union Station seen from Union Station Parking Garage No Pixel Shift.jpg / Worcester Union Station seen from Union Station Parking Garage Pixel shift.jpg",
+    "processing": "取两幅原片中同一根旗杆的局部，将像素位移图等比缩至相同显示尺度，左单张、右合成。对照图沿用 CC BY 4.0。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrls": [
+      "https://commons.wikimedia.org/wiki/File:Worcester_Union_Station_seen_from_Union_Station_Parking_Garage_No_Pixel_Shift.jpg",
+      "https://commons.wikimedia.org/wiki/File:Worcester_Union_Station_seen_from_Union_Station_Parking_Garage_Pixel_shift.jpg"
+    ],
+    "imageUrls": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/2e/Worcester_Union_Station_seen_from_Union_Station_Parking_Garage_No_Pixel_Shift.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Worcester_Union_Station_seen_from_Union_Station_Parking_Garage_Pixel_shift.jpg"
+    ]
+  },
+  {
+    "file": "advanced/macro-columbine.jpg",
+    "title": "两幅紫色耧斗菜微距照并排，左图复制倍率为 1∶2，右图为 1∶1，取景范围相近",
+    "author": "David Siegfried",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full-Frame_and_Micro_Four_Thirds_Macro_Equivalent_Images_-_Columbine_Flower.jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Full-Frame and Micro Four Thirds Macro Equivalent Images - Columbine Flower.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Full-Frame_and_Micro_Four_Thirds_Macro_Equivalent_Images_-_Columbine_Flower.jpg",
+    "processing": "保留作者的左右对照和原始倍率标注，等比缩小并转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "file": "advanced/nikon-z-mc105.jpg",
+    "title": "尼康 NIKKOR Z MC 105mm f/2.8 VR S 微距镜头，镜身下端标有 MC 105/2.8 S",
+    "author": "TTTNIS",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_Nikkor_Z_MC_105mm_f2.8_VR_01.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Nikon Nikkor Z MC 105mm f2.8 VR 01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nikon_Nikkor_Z_MC_105mm_f2.8_VR_01.jpg",
+    "processing": "保留完整构图，按离线阅读尺寸转存 JPEG。",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "file": "advanced/bokeh-cat-eye.jpg",
+    "title": "白色树枝旁的金色灯斑，靠近画面中央的较圆，右下角的两端收尖",
+    "author": "IQRemix",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merry_Bokeh_Christmas_(23307875831).jpg",
+    "retrievedAt": "2026-12-13",
+    "originalTitle": "Merry Bokeh Christmas (23307875831).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Merry_Bokeh_Christmas_%2823307875831%29.jpg",
+    "processing": "采用维基共享资源提供的 1280 像素宽版本，保留完整构图。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Merry_Bokeh_Christmas_%2823307875831%29.jpg/1280px-Merry_Bokeh_Christmas_%2823307875831%29.jpg"
+  },
+  {
+    "file": "advanced/rack-focus.jpg",
+    "title": "拉焦前后两帧，上图近处铁丝清楚，下图远处俯身工作的人清楚",
+    "author": "Michael Weinman",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CostaRica_Working_Rack_Focus_from_wires.webm",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "CostaRica Working Rack Focus from wires.webm",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/CostaRica_Working_Rack_Focus_from_wires.webm",
+    "processing": "从原视频约 0.5 秒及 7.5 秒处各取一个完整画帧，上下排列并等比缩小。图版沿用 CC BY-SA 2.0。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "file": "advanced/hdr-burst-clock.jpg",
+    "title": "钟面下方的窗格局部，左侧单帧布满彩色噪点，右侧合并后可辨暗处窗框",
+    "author": "Google Research · Samuel W. Hasinoff 等",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://storage.googleapis.com/hdrplusdata/README.html",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "HDR+ Burst Photography Dataset · 33TJ_20150612_193954_263 · payload_N001.dng / merged.dng",
+    "imageUrls": [
+      "https://storage.googleapis.com/hdrplusdata/20171106_subset/bursts/33TJ_20150612_193954_263/payload_N001.dng",
+      "https://storage.googleapis.com/hdrplusdata/20171106_subset/results_20161014/33TJ_20150612_193954_263/merged.dng"
+    ],
+    "referenceFrameUrl": "https://storage.googleapis.com/hdrplusdata/20171106_subset/results_20161014/33TJ_20150612_193954_263/reference_frame.txt",
+    "processing": "十帧原始连拍的参考帧（从零计为 1）与研究团队的合并 DNG 用相同参数显影。按窗框对齐，裁取各 360 × 380 像素并排，转存 JPEG。图版沿用 CC BY-SA 4.0。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "citation": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen, Marc Levoy. Burst photography for high dynamic range and low-light imaging on mobile cameras. ACM Transactions on Graphics 35(6), 2016."
+  },
+  {
+    "file": "advanced/delano-midwife.jpg",
+    "title": "左图助产士提着出诊包走在乡间土路上，右图她俯身整理椅上的出诊用品",
+    "author": "Jack Delano · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://blogs.loc.gov/picturethis/2023/09/shadowing-a-midwife-in-greene-county-georgia/",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Midwife going on a call, carrying her kit, near Siloam, Greene County, Georgia / Midwife wrapping her kit to go on a call in Greene County, Georgia",
+    "sourceUrls": [
+      "https://hdl.loc.gov/loc.pnp/fsa.8c29211",
+      "https://hdl.loc.gov/loc.pnp/fsa.8c29209"
+    ],
+    "imageUrls": [
+      "https://tile.loc.gov/storage-services/master/pnp/fsa/8c29000/8c29200/8c29211a.tif",
+      "https://tile.loc.gov/storage-services/master/pnp/fsa/8c29000/8c29200/8c29209a.tif"
+    ],
+    "processing": "美国国会图书馆 FSA 黑白底片。两张扫描件均保留底片边缘和编号，等高缩小、左右并置。次序由《赴光》编排，不代表拍摄先后。"
+  },
+  {
+    "file": "advanced/belin-1930.jpg",
+    "title": "贝兰图像传输装置，金属圆筒、支架和一排接线柱装在同一张木台上",
+    "author": "摄影者不详 · Touring Club Italiano",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_Telephotography._Belin_device_for_transmitting_photographic_images_1930_-_Touring_Club_Italiano_7_952.jpg",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Telephotography. Belin device for transmitting photographic images · Touring Club Italiano 7_952.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Photo_Telephotography._Belin_device_for_transmitting_photographic_images_1930_-_Touring_Club_Italiano_7_952.jpg",
+    "processing": "采用维基共享资源提供的 1280 像素宽版本，保留完整构图。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "catalogId": "7_952.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Photo_Telephotography._Belin_device_for_transmitting_photographic_images_1930_-_Touring_Club_Italiano_7_952.jpg/1280px-Photo_Telephotography._Belin_device_for_transmitting_photographic_images_1930_-_Touring_Club_Italiano_7_952.jpg"
+  },
+  {
+    "file": "advanced/dog-bell.jpg",
+    "title": "铃铛通过金属环系在狗的项圈上",
+    "author": "Rukatrewa",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumel%C3%A9n.JPG",
+    "retrievedAt": "2026-12-12",
+    "originalTitle": "Kumelén.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Kumel%C3%A9n.JPG",
+    "processing": "保留原图构图与尺寸，未作裁切。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "file": "advanced/canon-old-fd-mount.jpg",
+    "title": "\"Old\" Canon FD mount on Canon FD 135 F 3.5",
+    "author": "François Collard",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_Old_FD_Mount.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/canon-nfd-mount-features.jpg",
+    "title": "As described in a brochure published by Canon in 1978: Automatic/Manual Aperture Lever - stops down the lens to the selected aperture when the exposure is taken",
+    "author": "Mliu92",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_nFD_mount_features.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/canon-ef-telephoto-mount.jpg",
+    "title": "Photo of the mount used by Canon EF Telephoto lenses. Note the three extra electronic contacts. Lens that was used as subject, is the Canon EF 70-200mm f/4L USM",
+    "author": "Nebrot",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EF_telephoto_lens_mount.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/nikon-f-bajonett-afd.jpg",
+    "title": "Nikon F-Bajonett eines AF-D 35-80mm",
+    "author": "eigene Arbeit",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_F-Bajonett.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/nikon-af-24-120.jpg",
+    "title": "The AF Nikkor 24-120mm 1:3.5-5.6 lens for F-mount cameras.",
+    "author": "Dudhhr",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_AF_Nikkor_24-120mm_3.5-5.6.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/canon-ef-camera-mount.jpg",
+    "title": "Photo of the mount used by Canon EF mount cameras.",
+    "author": "Nebrot",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EF_camera_mount.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/flange-focal-length-2types.png",
+    "title": "Flange Focal Length (2 types; Single-lens reflex camera and Mirrorless interchangeable-lens camera)",
+    "author": "Shigeru23",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flange_Focal_Length_(2_types_camera).PNG",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/sony-a7riii-sensor-mount.jpg",
+    "title": "Sony a7R III digital camera sensor behind E-mount lens mount",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_a7R_III_Digital_Camera_Sensor_(29269149548).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/35mm-film-in-camera.jpg",
+    "title": "Film in a camera. Its a 35mm camera with unexposed film",
+    "author": "Alvaroland19",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:35mm_Film.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/xpan-panoramic-sample.jpg",
+    "title": "Hasselblad Xpan 45mm Fujifilm Superia 400",
+    "author": "Mark Towning",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_with_XPan.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/xpan-ares-oyster-port.jpg",
+    "title": "Port ostréicol d'Arès, France (panoramique)",
+    "author": "Wikimedia Commons contributors",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_ostr%C3%A9icol_d%27Ar%C3%A8s,_France_(panoramique).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/focal-plane-shutter-mech.jpg",
+    "title": "A focal plane shutter from a Yashica TL Electro-X. The first curtain release is the tab on the right edge of the silver plate near the top. The second curtain r",
+    "author": "Hustvedt",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Focal-plane_shutter.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/leaf-shutter-diagram.png",
+    "title": "A simple leaf shutter. Shutter plate Aperture covered by leaf shutter Aperture during exposure Leaf blade Catch mechanism Butterfly spring",
+    "author": "User:Mysid, en:User:Fabricator4",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaf_shutter.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/compur-shutter-gears.jpg",
+    "title": "Aufbau des Compur-Doppelkurvengetriebes für Übersetzungsverhältnisse von 1 : 3 bis 1 : 6 1. Übertragungsscheibe, 2. Treibende Welle, 3. Kurbelwelle, 4. Mitnehme",
+    "author": "Lorenz Braren",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compur-Getriebe.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/apollo-hasselblad-museum.jpg",
+    "title": "Apollo lunar landing missions were equipped with several camera systems. This 70 mm Hasselblad still camera with lens and ﬁlm magazine is identical to one of th",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_Hasselblad_Camera.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/aldrin-apollo-11-reseau.jpg",
+    "title": "Short description: Astronaut Buzz Aldrin on the Moon Full description: Astronaut Buzz Aldrin, Lunar Module pilot, walks on the surface of the Moon near the leg ",
+    "author": "Neil A. Armstrong",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/aldrin-bootprint-as11.jpg",
+    "title": "Apollo 11 Hasselblad image from film magazine 40/S - EVA The NASA Special Publication 246, Lunar Photographs from Apollos 8, 10, and 11 (1971) has the following",
+    "author": "Buzz Aldrin",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877_(21472308758).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/gibbs-crater-as15.jpg",
+    "title": "Rim of Gibbs with recent small crater, on the moon.This is figure 3-34 from the Apollo 15 Preliminary Science Report (NASA SP-289), which has the following capt",
+    "author": "NASA",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rim_of_Gibbs_crater_AS15-81-10920.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/bayer-pattern-cfa.png",
+    "title": "Bayer pattern for demosaicing",
+    "author": "Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/pentax-k1-body.jpg",
+    "title": "PENTAX K-1 + smc PENTAX-A 1:1.2 50mm",
+    "author": "名古屋太郎",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PENTAX_K-1_%2B_A_50mm_F1.2.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/foveon-absorption-x3.png",
+    "title": "Absorption and cross section of the silicon wafer for one pixel of a Foveon X3 CMOS image sensor.",
+    "author": "wdwd",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Absorption-X3.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/sigma-sd14-foveon.jpg",
+    "title": "Sigma SD-14",
+    "author": "thierrytutin",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigma_SD-14_(4094088964).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/sensor-sizes-comparison.png",
+    "title": "Diagram comparing image sensor formats as used in digital cameras. For the sensor formats commonly used in DSLRs, the sensors are shown in comparison to the so-",
+    "author": "RenniePet at English Wikipedia Later version(s) were uploaded by Dicklyon at en.wikipedia. First versions on Commons by User:hotshot977. Most recent versions by",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SensorSizes.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/mtf-usaf1951.png",
+    "title": "USAF-1951 map, calibrated",
+    "author": "Setreset",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:USAF-1951.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/mtf-siemens-star.png",
+    "title": "A siemens star, rendered as SVG (created manually).",
+    "author": "Leonhard Wimmer",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siemens_star.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/mtf-otf-illustration.png",
+    "title": "Illustration of the optical transfer function and its relation to image quality",
+    "author": "Wikipedia contributors",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://en.wikipedia.org/wiki/File:Illustration_of_the_optical_transfer_function_and_its_relation_to_image_quality.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/macro-2to1-demo.jpg",
+    "title": "Macro photography magnification of 2:1",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro-2_1_Luc_Viatour.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/macro-extube-diagram.png",
+    "title": "Close - up photography using extension tube. 1 - Camera lens. 2 - Extension tube. 3 - Film or sensor. y - Object height. y'- Image height. l - Width of extensio",
+    "author": "Tamasflex",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ExTubeMacro.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/macro-bellows.jpg",
+    "title": "A bellows for macrophotography mounted in a Canon FT QL (1966).",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellows_macro.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/bokeh-helios-swirly.jpg",
+    "title": "Swirly bokeh",
+    "author": "AH AP",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helios_44M-7_-_3.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/bokeh-stf-round.jpg",
+    "title": "Ludwigsburg, Germany, Dreieinigkeitskirche (Trinity Church, usually just called the Catholic Church locally) on the market square: deliberately defocused shot o",
+    "author": "Roman Eisele",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludwigsburg_-_Altstadt_-_Marktplatz_-_Dreieinigkeitskirche_-_Weihnachtsbaum-Bokeh_(F2.8).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/bokeh-aperture-compare.jpg",
+    "title": "How the bokeh can vary with the aperture on a camera. Canon EF lens 50mm f/1.4 maximum open (1,4) and minimum open (22).",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aperture_and_bokeh.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/breath-lens-equation.png",
+    "title": "Diagram explaining the variables in the lens equation",
+    "author": "Sjlegg at English Wikibooks",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_equation.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/breath-arri-follow-focus.jpg",
+    "title": "Arri 35II MOS 35mm motion picture film camera with a crystal sync drive, viewfinder extender, a follow focus, and a Clairmont-modified Carl Zeiss anamorphic zoo",
+    "author": "Binba",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arri_35II_with_anamorphic_zoom.JPG",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/scan-propeller.jpg",
+    "title": "de Havilland Canada Dash 8 propellor with rolling-shutter artifact from Pixel 3 camera",
+    "author": "Dicklyon",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propellor_with_rolling-shutter_artifact.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/scan-rolling-shutter.png",
+    "title": "The effect of a simulated rolling shutter on a spinning disc. The jagged appearance is due to the small number of rows; the higher number of rows in a real came",
+    "author": "Cmglee",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolling_shutter_effect.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/scan-cmos-distortion.jpg",
+    "title": "Distortion of a quickly moving subject due to the en:Rolling Shutter effect of a CMOS photo sensor: In the time that the sensor needs to expose its lines to the",
+    "author": "Axel1963",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMOS_rolling_shutter_distortion.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alias-nyquist.png",
+    "title": "Nyquist-Shannon sampling theorem: Why, if the frequency of a signal is higher than half of the sampling frequency, there will be aliasing.",
+    "author": "Peterpall",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyquist_Aliasing.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alias-folding.png",
+    "title": "Graph of frequency aliasing, showing folding frequency and periodicity. Frequencies above ƒs/2 (the Nyquist frequency) have an alias below ƒs/2, whose value is ",
+    "author": "Nils R. Barth",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aliasing-folding.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alias-bayer.png",
+    "title": "A Bayer pattern on a sensor in isometric perspective/projection",
+    "author": "en:User:Cburnett",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayer_pattern_on_sensor.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alias-bricks.jpg",
+    "title": "A brick wall demonstrating a Moiré pattern when badly downsampled.",
+    "author": "This picture/image was taken/created by me. See my w:User:Cburnett page for attribution or for other licenses.",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moire_pattern_of_bricks.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/stack-airy-disk.png",
+    "title": "Airy disk. Diffraction pattern of a point light-source seen through a round aperture. I(r)=(J1(r)r)2 The brightness of the color shows the square-root of the in",
+    "author": "Geek3",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airydisk_sqrt.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/stack-flower-24.jpg",
+    "title": "Single flower of a loosestrife (Lysimachia punctata). Focus stack of 24 frames",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gilbweiderich_(Lysimachia_punctata)_Bl%C3%BCte_Focus_stacked-20220607-RM-163906.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/stack-rig.jpg",
+    "title": "This is my latest kit for focus stacking. In this shot I have the Nikon 10x objective fitted in front of the Canon lens to give an overall 5x magnification I be",
+    "author": "Martin Cooper from Ipswich, UK",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stacking_Rig_for_Macro_photography_of_insects.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/burst-poisson.png",
+    "title": "Plot of the probability mass function for the Poisson distribution.",
+    "author": "Skbkekas",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poisson_pmf.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/burst-shot-noise.png",
+    "title": "an example of a gray-scale image made of pure Gaussian noise. I created it with the following Matlab/Octave code: %width of output image w=512; %number of photo",
+    "author": "Alessio Damato",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image_shot_noise_example.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/burst-orion-nebula.jpg",
+    "title": "From Flickr: \"It's a bit noisy and the color may not be quite right, but this is (as of January 11th, 2009) my best image of M42. The tracking has improved a bi",
+    "author": "Opo Terser",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Orion_Nebula_(M42).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/hole-roy-stryker.jpg",
+    "title": "Roy Stryker, head of the Information Division of the Farm Security Administration or FSA during the Depression.",
+    "author": "John Collier Jr.",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roy_Stryker.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/hole-stryker-team.jpg",
+    "title": "Photograph of Farm Security Administration photographers (left to right) John Vachon, Arthur Rothstein and Russell Lee with Roy Stryker (right), reviewing photo",
+    "author": "Beaumont Newhall",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stryker-FSA-Photographers.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/doctor-contact-sheet.jpg",
+    "title": "This file is a 200 dpi photo contact sheet having images from roll of film # A9138 of the August 9, 1974 - January 20, 1977 Gerald R. Ford (abbreviated as GRF) ",
+    "author": "William Fitz-Patrick",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_A9138_NLGRF_photo_contact_sheet_(1976-04-05)(Gerald_Ford_Library).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/doctor-contact-sheet-bw.jpg",
+    "title": "President Ronald Reagan, Patrick Burnside, Linda Smyre, Dr. Burnside, Shawn Hart, Charles Wolfe, Kevin Moll, Ronald Rupp, Joseph Swindel, J.L. Tarr, Dr. MacAvoy",
+    "author": "William Fitz-Patrick",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reagan_Contact_Sheet_BW_6213.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/wire-first-wirephoto-1935.jpg",
+    "title": "The first wirephoto distributed by the Associated Press on 1 January 1935",
+    "author": "Thomas Sande, Associated Press",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_wirephoto.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/wire-belinograph-1912.jpg",
+    "title": "Belinograph-CnAM 18774-IMG 5328-white",
+    "author": "Rama",
+    "license": "CC BY-SA 3.0 fr",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belinograph-CnAM_18774-IMG_5328-white.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/wire-belinograph-1953.jpg",
+    "title": "Belinograph BEP-2V telephotograph, Édouard Belin, 1953.",
+    "author": "Sandstein",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belinograph_BEP-2V_-_MfK_Bern.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/dots-shantytown-1880.jpg",
+    "title": "Photograph \"A Scene in Shantytown, New York\" appearing in the March 4, 1880 edition of the New York Daily Graphic, the first halftone photograph reproduced in a",
+    "author": "The Daily Graphic",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Scene_in_Shantytown,_New_York_(1880).png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/dots-halftone-intro.png",
+    "title": "Left: halftone dot pattern with increasing size downwards, Right: how the human eye would see this, when viewed from a sufficient distance.",
+    "author": "Halftoning introduction.png: Slippens / derivative work: McSush",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halftoning_introduction.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/dots-cmyk-angles.png",
+    "title": "Four examples of typical CMYK halftone screen angles.",
+    "author": "Cmglee",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMYK_screen_angles.svg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/dots-cmyk-rosette.jpg",
+    "title": "Close-up of CMYK print raster. From a newspaper weather report. The rasters are misaligned by about two dots, but that makes it very clear how the colors mix wi",
+    "author": "Hankwang at en.wikipedia",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMYK_raster_print.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/earth-original-orientation.jpg",
+    "title": "Earthrise - Apollo 8 Hasselblad image from film magazine 14/B - Lunar Orbit, Trans-Earth Coast.This photo was used on the cover of the Analysis of Apollo 8 Phot",
+    "author": "NASA/Apollo 8",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AS08-14-2383_(21713574299).jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/earth-lunar-orbiter-1966.jpg",
+    "title": "The world's first view of Earth taken by a spacecraft from the vicinity of the Moon. The photo was transmitted to Earth by the United States Lunar Orbiter 1 and",
+    "author": "NASA",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_View_of_Earth_from_Moon.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/earth-lunar-orbiter-restored.jpg",
+    "title": "This restored old image of Earth was released by NASA in 2008. The Lunar Orbiter 1 spacecraft took the iconic photograph of Earth rising above the lunar surface",
+    "author": "NASA, Lunar Orbiter Image Recovery Project",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_View_of_Earth_from_Moon_-_reprocessed_wide.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/region-atget-gobelins.jpg",
+    "title": "Eugène Atget - Magasin, Avenue des Gobelins - Google Art Project",
+    "author": "Eugène Atget",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget_-_Magasin,_Avenue_des_Gobelins_-_Google_Art_Project.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/region-atget-sevres.jpg",
+    "title": "Boutique Journaux, Rue de Sèvres, Paris",
+    "author": "Eugène Atget",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Boutique_Journaux,_Rue_de_S%C3%A8vres,_Paris,_1910%E2%80%9311.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/place-snake-river-overlook.jpg",
+    "title": "Grand Teton from the Snake River Overlook",
+    "author": "Frank Kovalchek",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Teton_from_the_Snake_River_Overlook.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/place-exif-gps.png",
+    "title": "Reveal 1.2 displaying the Exif header of a photo with tags for georeferencing",
+    "author": "Emilio Gómez Fernández",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EXIF_Reveal_-_GPS_Info.png",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alt-braille-display.jpg",
+    "title": "Refreshable Braille display",
+    "author": "Eddau",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refreshable_Braille_display_2010_0123.JPG",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/alt-tactile-museum.jpg",
+    "title": "Greek section of the Homer State tactile Museum",
+    "author": "Monica Bernacchia",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sala_Greca_del_Museo_Tattile_Statale_Omero.jpg",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/hole-vachon-1095.jpg",
+    "title": "Daughter of Nat Williamson, Guilford County, North Carolina (FSA)",
+    "author": "John Vachon · Library of Congress",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/pictures/item/2017716988/",
+    "retrievedAt": "2026-12-14"
+  },
+  {
+    "file": "advanced/aldrin-salute-as11.jpg",
+    "title": "Aldrin salutes the flag, Apollo 11",
+    "author": "NASA",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buzz_salutes_the_U.S._Flag.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/doctor-field-opener.jpg",
+    "title": "Country Doctor, opening frame",
+    "author": "W. Eugene Smith · LIFE",
+    "license": "See source",
+    "sourceUrl": "https://yesterdaytoday.net/2022/02/02/38-amazing-vintage-photos-of-a-country-doctor-while-making-housecalls-treating-patients-in-1948/",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/doctor-kitchen-coffee.jpg",
+    "title": "Country Doctor, kitchen coffee",
+    "author": "W. Eugene Smith · LIFE",
+    "license": "See source",
+    "sourceUrl": "https://yesterdaytoday.net/2022/02/02/38-amazing-vintage-photos-of-a-country-doctor-while-making-housecalls-treating-patients-in-1948/",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/doctor-bag-contents.jpg",
+    "title": "Country Doctor, bag contents (unpublished)",
+    "author": "W. Eugene Smith · LIFE",
+    "license": "See source",
+    "sourceUrl": "https://yesterdaytoday.net/2022/02/02/38-amazing-vintage-photos-of-a-country-doctor-while-making-housecalls-treating-patients-in-1948/",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/hindenburg-1937.jpg",
+    "title": "Hindenburg disaster",
+    "author": "Sam Shere",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/blue-marble-as17.jpg",
+    "title": "The Blue Marble (AS17-148-22727)",
+    "author": "NASA / Apollo 17 crew",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "advanced/earthrise-bw-first-frame.jpg",
+    "title": "Earthrise first frame AS08-13-2329",
+    "author": "NASA / Bill Anders",
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+    "retrievedAt": "2026-12-15"
+  },
+  {
+    "file": "practice/river-base.jpg",
+    "title": "Foggy River Morning · DSC04331 · Neutral RAW rendering",
+    "author": "Steve (123sg)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/foggy-river-morning/55565",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/bbpdVkGvsUtoitfAkM3VPLcZ3nm.ARW",
+    "originalSha256": "2715f4a052b16196d2928616a7be545b55a2228ba27d423fb0909f32eeb8207c",
+    "size": [
+      1900,
+      1265
+    ]
+  },
+  {
+    "file": "practice/river-reference.jpg",
+    "title": "Foggy River Morning · DSC04331 · Author edit",
+    "author": "Steve (123sg)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/foggy-river-morning/55565",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/3/9/394b81e49c6523df45b424ddedca6ec44df03576.jpeg",
+    "originalSha256": "2b788342f57795caa1602ffb41df9d1627b16097fdbaa4e028bb9436762136c5",
+    "size": [
+      1900,
+      1265
+    ]
+  },
+  {
+    "file": "practice/cat-base.jpg",
+    "title": "A cat under the streetlights · DSC_3047 · RAW rendering with lamp white balance",
+    "author": "Alexander (a286)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-cat-under-the-streetlights/25707",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/nUOJyNCwYere6QxhfihVZrEt3SP.NEF",
+    "originalSha256": "eec645dd2c96e90e8cda8384623d593d03b134be0e73dc69f034322d2a2632c5",
+    "size": [
+      1904,
+      1273
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": [
+          0.87,
+          1.0,
+          3.9,
+          1.0
+        ],
+        "bright": 1,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 16,
+        "decodedSize": [
+          6032,
+          4032
+        ]
+      },
+      "preResize": {
+        "size": [
+          1920,
+          1283
+        ],
+        "filter": "OpenCV INTER_AREA, 16-bit"
+      },
+      "model": "affine",
+      "polynomialDegree": 1,
+      "radialMaxDegree": 0,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          8.004195341678805,
+          4.995446467007768
+        ],
+        [
+          1,
+          0,
+          -1.2904696565259983,
+          0.011196052860519409
+        ],
+        [
+          0,
+          1,
+          -0.002444727076361734,
+          -1.2459478099304848
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 98,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "fb63dceef43c1970e0c4cafa5127988590d1328fa4735e96eb341f138370adff",
+      "jpegSha256": "f1e616d478e4d7a6d403b47c2026471049e8f4e6d75594ec4f73cc315eeaebb6",
+      "bytes": 719569
+    },
+    "processing": "Luminance non-local means and edge-aware chroma denoise."
+  },
+  {
+    "file": "practice/cat-reference.jpg",
+    "title": "A cat under the streetlights · DSC_3047 · Author edit",
+    "author": "Alexander (a286)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-cat-under-the-streetlights/25707",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/f/e/fe53aa158b0550b03fb913fe37fe19d84be05b48.jpeg",
+    "originalSha256": "255609a02241205f6f406f120a0d010e158b288d55bf79f8a9c5cd1c3bf6bf0a",
+    "size": [
+      1904,
+      1273
+    ]
+  },
+  {
+    "file": "practice/sun-base.jpg",
+    "title": "Fog against the sunrise · 5563 · Neutral RAW rendering",
+    "author": "Eduardo Battaglia",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/fog-against-the-sunrise/21892",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/b0ncf42cmzZlEPTFO8ApVLNEvEl.NEF",
+    "originalSha256": "0e7d4cde89d2f8fb00f70d593bdfd6c3e71c8a2a5661e36016b3a6cbb5e0c630",
+    "size": [
+      1904,
+      1272
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": "camera",
+        "bright": 1,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 8,
+        "decodedSize": [
+          6016,
+          4016
+        ]
+      },
+      "preResize": {
+        "size": [
+          1920,
+          1282
+        ],
+        "filter": "Pillow LANCZOS"
+      },
+      "model": "global polynomial with shared radial terms",
+      "polynomialDegree": 1,
+      "radialMaxDegree": 5,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          7.633695387740102,
+          4.650141211574288
+        ],
+        [
+          1,
+          0,
+          -13.939105485641221,
+          -0.010869596076384717
+        ],
+        [
+          0,
+          1,
+          0.03509280101888375,
+          -9.2982512832003
+        ],
+        [
+          3,
+          0,
+          1.5447361899376975,
+          0.0
+        ],
+        [
+          2,
+          1,
+          0.0,
+          1.03198762268947
+        ],
+        [
+          1,
+          2,
+          0.6894371092757384,
+          0.0
+        ],
+        [
+          0,
+          3,
+          0.0,
+          0.4605903377094218
+        ],
+        [
+          5,
+          0,
+          3.973732771871328,
+          0.0
+        ],
+        [
+          4,
+          1,
+          0.0,
+          2.654720633308996
+        ],
+        [
+          3,
+          2,
+          3.5470637033288264,
+          0.0
+        ],
+        [
+          2,
+          3,
+          0.0,
+          2.3696770118877453
+        ],
+        [
+          1,
+          4,
+          0.7915517749793098,
+          0.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          0.5288097992508834
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 91,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "a6917ca5e3da6623843d86c321977ce5c8a72609f06d0a8927ebd1a411582638",
+      "jpegSha256": "30b7103d78e8e8103730dfafee356ddaac8beba14eb5a53b2e1d85a4e2ac205e",
+      "bytes": 115401
+    }
+  },
+  {
+    "file": "practice/sun-reference.jpg",
+    "title": "Fog against the sunrise · 5563 · Author edit",
+    "author": "Eduardo Battaglia",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/fog-against-the-sunrise/21892",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/4/2/4292929c796ca368641d6f680ed743c3ba74fbc2.jpeg",
+    "originalSha256": "aeaace29489b234dd3d1b6a482b05ddef6405ba6b969f6a0fc238ad0ef105d87",
+    "size": [
+      1904,
+      1272
+    ]
+  },
+  {
+    "file": "practice/berlin-base.jpg",
+    "title": "Berlin, Alexanderplatz · DSC_6587 · Daylight RAW rendering (8x brightness)",
+    "author": "Ogven",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/berlin-alexanderplatz/50068",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/OYpuLkNQ2gYPTDf2LUrS6CO3h5.NEF",
+    "originalSha256": "59f54dff9f57ad26eee4f6328cf28ab84d4754723062b760c993c3c68b22554c",
+    "size": [
+      1868,
+      1247
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": "daylight",
+        "bright": 8,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 16,
+        "decodedSize": [
+          6040,
+          4032
+        ]
+      },
+      "preResize": {
+        "size": [
+          1920,
+          1282
+        ],
+        "filter": "OpenCV INTER_AREA, 16-bit"
+      },
+      "model": "global polynomial with shared radial terms",
+      "polynomialDegree": 4,
+      "radialMaxDegree": 9,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          46.82694097659389,
+          41.939737975491475
+        ],
+        [
+          1,
+          0,
+          -26.44350173158988,
+          -0.03931836604108395
+        ],
+        [
+          0,
+          1,
+          -0.1697994043242398,
+          -17.571847959491077
+        ],
+        [
+          2,
+          0,
+          -4.998607874403748,
+          -1.9833063464220904
+        ],
+        [
+          1,
+          1,
+          -2.5655457260547276,
+          -2.3637385156511184
+        ],
+        [
+          0,
+          2,
+          -1.218990237431141,
+          -2.224764900521991
+        ],
+        [
+          3,
+          0,
+          -30.103808816399777,
+          -0.019663128780537956
+        ],
+        [
+          2,
+          1,
+          0.17740682073538347,
+          -20.221525146557966
+        ],
+        [
+          1,
+          2,
+          -13.489879595052894,
+          -0.1052259694146587
+        ],
+        [
+          0,
+          3,
+          0.10313309814234531,
+          -8.861437775233238
+        ],
+        [
+          4,
+          0,
+          2.021652743592342,
+          0.5630219654395399
+        ],
+        [
+          3,
+          1,
+          1.3338971814007692,
+          1.2987187000667175
+        ],
+        [
+          2,
+          2,
+          1.3908414940078773,
+          1.1938298183307021
+        ],
+        [
+          1,
+          3,
+          0.508105535866704,
+          0.45977026580636743
+        ],
+        [
+          0,
+          4,
+          0.4991849810679876,
+          0.057621741593692426
+        ],
+        [
+          5,
+          0,
+          -77.86518758768698,
+          0.0
+        ],
+        [
+          4,
+          1,
+          0.0,
+          -51.97959792390025
+        ],
+        [
+          3,
+          2,
+          -69.39888502259488,
+          0.0
+        ],
+        [
+          2,
+          3,
+          0.0,
+          -46.3278424106937
+        ],
+        [
+          1,
+          4,
+          -15.463281447038286,
+          0.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          -10.322650944569991
+        ],
+        [
+          7,
+          0,
+          84.07973802699888,
+          0.0
+        ],
+        [
+          6,
+          1,
+          0.0,
+          56.128176295325275
+        ],
+        [
+          5,
+          2,
+          112.40658860857167,
+          0.0
+        ],
+        [
+          4,
+          3,
+          0.0,
+          75.03801712788484
+        ],
+        [
+          3,
+          4,
+          50.09229515978179,
+          0.0
+        ],
+        [
+          2,
+          5,
+          0.0,
+          33.439556779575966
+        ],
+        [
+          1,
+          6,
+          7.440957763049827,
+          0.0
+        ],
+        [
+          0,
+          7,
+          0.0,
+          4.967277478866775
+        ],
+        [
+          9,
+          0,
+          -25.263815069118884,
+          0.0
+        ],
+        [
+          8,
+          1,
+          0.0,
+          -16.865084256526366
+        ],
+        [
+          7,
+          2,
+          -45.03374746871173,
+          0.0
+        ],
+        [
+          6,
+          3,
+          0.0,
+          -30.062678315569347
+        ],
+        [
+          5,
+          4,
+          -30.102912092758274,
+          0.0
+        ],
+        [
+          4,
+          5,
+          0.0,
+          -20.095466477339173
+        ],
+        [
+          3,
+          6,
+          -8.943271483669504,
+          0.0
+        ],
+        [
+          2,
+          7,
+          0.0,
+          -5.970160353391794
+        ],
+        [
+          1,
+          8,
+          -0.9963583994485503,
+          0.0
+        ],
+        [
+          0,
+          9,
+          0.0,
+          -0.6651279037003974
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 98,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "1707c4f7e1daba13cf97326a246a04985b0f3020aa29061bb3c65ce197031971",
+      "jpegSha256": "541b84d8e744f21643f0bb0e90262e5d5feca4c0eba2e0d2c8cdc6c104f9aa30",
+      "bytes": 972974
+    },
+    "processing": "Edge-aware denoise and shadow expansion before quantization. Radial lens falloff correction."
+  },
+  {
+    "file": "practice/berlin-reference.jpg",
+    "title": "Berlin, Alexanderplatz · DSC_6587 · Author edit",
+    "author": "Ogven",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/berlin-alexanderplatz/50068",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/6/9/691b35bc101f4bde78eb832b8d469a4764f3602a.jpeg",
+    "originalSha256": "0e4caba859597a94984d6ba70376edd53f2727cf72919fd7a5e5e648fea6dc1e",
+    "size": [
+      1868,
+      1247
+    ]
+  },
+  {
+    "file": "practice/poppy-base.jpg",
+    "title": "Poppy Sunset goes pop · DSC03065 · Neutral RAW rendering",
+    "author": "Yannic (mino)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/poppy-sunset-goes-pop/58581",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/tldAT0ZorOxbPI2bscroi7K7oVB.dng",
+    "originalSha256": "2521a0df0429606265712eb379c77358c3a248ed8095adcdba4104c8c3452415",
+    "size": [
+      1904,
+      1269
+    ]
+  },
+  {
+    "file": "practice/poppy-reference.jpg",
+    "title": "Poppy Sunset goes pop · DSC03065 · Author edit",
+    "author": "Yannic (mino)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/poppy-sunset-goes-pop/58581",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/d/6/d6fc95433161884e19ec87fd916a8b49b33c4c0e.jpeg",
+    "originalSha256": "39f6ff105c953d18564f4867900b400814f3dfbad50a49d2113f129f6fdb4aac",
+    "size": [
+      1904,
+      1269
+    ]
+  },
+  {
+    "file": "practice/ski-base.jpg",
+    "title": "First ski touring of the year · _DSC1444 · Neutral RAW rendering",
+    "author": "Bapt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/first-ski-touring-of-the-year/63065",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/7wyWVpMq46Gvy1yQrPzM8fno9qK.NEF",
+    "originalSha256": "89b34b5679226fa91093d199bd27dbd3d3b81b2b5d8cb362ddf63583928cca60",
+    "size": [
+      1520,
+      1900
+    ]
+  },
+  {
+    "file": "practice/ski-reference.jpg",
+    "title": "First ski touring of the year · _DSC1444 · Author edit",
+    "author": "Bapt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/first-ski-touring-of-the-year/63065",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/d/3/d339b933d1e8e5d940c63ed82860f6a1ad318c0c.jpeg",
+    "originalSha256": "2cdf0bcada1f11e64f84be134dcb4d0bd3855d1dfec2c72e41c696f33c77411c",
+    "size": [
+      1520,
+      1900
+    ]
+  },
+  {
+    "file": "practice/drop-base.jpg",
+    "title": "a drop of green · DSC02357 · Neutral RAW rendering",
+    "author": "Yannic (mino)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-drop-of-green/57905",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/2LdGJQlzCjZhpAXi2jaG0mMq4X3.dng",
+    "originalSha256": "6e642be4906789b7914685d9bda43be846ac3354d18736195d3b07505805ce14",
+    "size": [
+      1904,
+      1129
+    ],
+    "processing": "Removed stray background spots and reduced compression noise."
+  },
+  {
+    "file": "practice/drop-reference.jpg",
+    "title": "a drop of green · DSC02357 · Author edit",
+    "author": "Yannic (mino)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-drop-of-green/57905",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/4/3/430473a15c0a3582dc9f2a9d30e9760e6ab5e2ab.jpeg",
+    "originalSha256": "14a927e672449c2bf3ab992e96852846c8bf33d64b5a4b930c5bb0dafa1228f2",
+    "size": [
+      1904,
+      1129
+    ]
+  },
+  {
+    "file": "practice/race-base.jpg",
+    "title": "A Day at the Races · IMG_2026-10-11_10-22_0084 · Neutral RAW rendering",
+    "author": "Gerd",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-day-at-the-races/61493",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/bI8jRiYfwnn3bbOP7y0QEIfCLUu.CR3",
+    "originalSha256": "a67303212aba22d3cc6eff7188ebf0d1ca47b2413d058bafc1b604dcab8161b0",
+    "size": [
+      1904,
+      1271
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": "camera",
+        "bright": 1,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 8,
+        "decodedSize": [
+          8222,
+          5488
+        ]
+      },
+      "preResize": {
+        "size": [
+          3850,
+          2570
+        ],
+        "filter": "Pillow LANCZOS"
+      },
+      "model": "global polynomial with shared radial terms",
+      "polynomialDegree": 4,
+      "radialMaxDegree": 5,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          949.1011948643625,
+          406.42347298080705
+        ],
+        [
+          1,
+          0,
+          45.83194448535038,
+          -20.18361083812263
+        ],
+        [
+          0,
+          1,
+          13.213383422696946,
+          30.14515388066508
+        ],
+        [
+          2,
+          0,
+          0.2185211252514444,
+          1.5778584477009021
+        ],
+        [
+          1,
+          1,
+          1.651466353840592,
+          0.04464220767360072
+        ],
+        [
+          0,
+          2,
+          0.3504991362525758,
+          2.8204594782878174
+        ],
+        [
+          3,
+          0,
+          -7.61067228047626,
+          0.018414576534717394
+        ],
+        [
+          2,
+          1,
+          -0.02508419877916627,
+          -4.248519403257339
+        ],
+        [
+          1,
+          2,
+          -2.8504957941353215,
+          0.07928058072865687
+        ],
+        [
+          0,
+          3,
+          0.33204061881083285,
+          -1.3063051654196736
+        ],
+        [
+          4,
+          0,
+          -0.0934563511446096,
+          -0.8357592642809442
+        ],
+        [
+          3,
+          1,
+          -2.054927515224055,
+          -0.024339587674368404
+        ],
+        [
+          2,
+          2,
+          -0.21096984620537357,
+          -3.10022750125534
+        ],
+        [
+          1,
+          3,
+          -0.9401354808461502,
+          -0.09462966110342066
+        ],
+        [
+          0,
+          4,
+          -0.4467639049963314,
+          -1.6671604599727103
+        ],
+        [
+          5,
+          0,
+          4.680548362154494,
+          0.0
+        ],
+        [
+          4,
+          1,
+          0.0,
+          3.124462693434013
+        ],
+        [
+          3,
+          2,
+          4.171420255624612,
+          0.0
+        ],
+        [
+          2,
+          3,
+          0.0,
+          2.784598290388068
+        ],
+        [
+          1,
+          4,
+          0.9294181793811014,
+          0.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          0.6204256859208929
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 91,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "37c15717e4eaf04186f1c37a3350590fa40d8a0befd021cf3f0a415b23db26d3",
+      "jpegSha256": "f448618266210c1969026cbd2217c984a78788259c5f5fba9f417adba975fa40",
+      "bytes": 295329
+    }
+  },
+  {
+    "file": "practice/race-reference.jpg",
+    "title": "A Day at the Races · IMG_2026-10-11_10-22_0084 · Author edit",
+    "author": "Gerd",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/a-day-at-the-races/61493",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/4/9/49abcd8131fb65a51be0ac705b68e9a4a74e59fc.jpeg",
+    "originalSha256": "893717b72e9aab02562b7a50a3212582f0d274b62d9b3fd511a41d79ff2cf590",
+    "size": [
+      1904,
+      1271
+    ]
+  },
+  {
+    "file": "practice/night-base.jpg",
+    "title": "Night Photo Grading · 20231212_0062 · Neutral RAW rendering",
+    "author": "Tony Barrett (TonyBarrett)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/night-photo-grading/40918",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/v939jS1sM0KvrDj5sXtqH1Ocxv2.DNG",
+    "originalSha256": "6731c2f2a1288027efe5045310c95fd78c4d6c6121fddd54a8c1a882b54094db",
+    "size": [
+      1904,
+      1269
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": "camera",
+        "bright": 1,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 16,
+        "decodedSize": [
+          6020,
+          4024
+        ]
+      },
+      "preResize": {
+        "size": [
+          1920,
+          1283
+        ],
+        "filter": "OpenCV INTER_AREA, 16-bit"
+      },
+      "model": "global polynomial with shared radial terms",
+      "polynomialDegree": 2,
+      "radialMaxDegree": 5,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          7.975626615446894,
+          6.786120290684288
+        ],
+        [
+          1,
+          0,
+          1.6029764172877434,
+          -0.1418767643840122
+        ],
+        [
+          0,
+          1,
+          0.12492533492158187,
+          1.022282635514701
+        ],
+        [
+          2,
+          0,
+          0.040125005029712946,
+          0.03817257650066369
+        ],
+        [
+          1,
+          1,
+          -0.421376411074076,
+          0.009988330118393382
+        ],
+        [
+          0,
+          2,
+          0.0017522059607556612,
+          -0.35901311831474214
+        ],
+        [
+          3,
+          0,
+          -22.762994983745546,
+          0.0
+        ],
+        [
+          2,
+          1,
+          0.0,
+          -15.171344870994274
+        ],
+        [
+          1,
+          2,
+          -10.11157386622465,
+          0.0
+        ],
+        [
+          0,
+          3,
+          0.0,
+          -6.739279010629769
+        ],
+        [
+          5,
+          0,
+          10.960154498799966,
+          0.0
+        ],
+        [
+          4,
+          1,
+          0.0,
+          7.304850871311531
+        ],
+        [
+          3,
+          2,
+          9.737243440855393,
+          0.0
+        ],
+        [
+          2,
+          3,
+          0.0,
+          6.489790927754985
+        ],
+        [
+          1,
+          4,
+          2.1626955586452405,
+          0.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          1.4414184159247951
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 98,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "7bd58c8bdc6c8d6214370f1b63b62d85b30ca5a7262d21f4629bbb42427f0977",
+      "jpegSha256": "9672638ef0cc61b44970ef32491c555a22af44a7f9aa45f7203a58dcd8e999db",
+      "bytes": 727931
+    },
+    "processing": "Edge-aware denoise and shadow expansion before quantization."
+  },
+  {
+    "file": "practice/night-reference.jpg",
+    "title": "Night Photo Grading · 20231212_0062 · Author edit",
+    "author": "Tony Barrett (TonyBarrett)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/night-photo-grading/40918",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/6/8/68cab6d1a007e6720273a6bfd8d36a5ae462ebf3.jpeg",
+    "originalSha256": "f1902e9a69518854dd6f315cabbededc0b2a3eff3a971b36646df31815982b7c",
+    "size": [
+      1904,
+      1269
+    ]
+  },
+  {
+    "file": "practice/lake-base.jpg",
+    "title": "Blue, I mean, black hour · IMG_3184 · Neutral RAW rendering",
+    "author": "Len Philpot (lphilpot)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/blue-i-mean-black-hour/62353",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://discuss.pixls.us/uploads/short-url/7l15jLt3AvZ8xevLMrUUMxkfoyZ.CR3",
+    "originalSha256": "d1c2a9854e694a24e5e4d6e3df1757e103c3a0b9784eefa25077c2c746076154",
+    "size": [
+      1904,
+      1072
+    ],
+    "geometry": {
+      "source": "original raw",
+      "decode": {
+        "whiteBalance": "camera",
+        "bright": 1,
+        "noAutoBright": true,
+        "gamma": [
+          2.4,
+          12.92
+        ],
+        "colorSpace": "sRGB",
+        "bits": 8,
+        "decodedSize": [
+          6024,
+          4020
+        ]
+      },
+      "preResize": {
+        "size": [
+          1920,
+          1281
+        ],
+        "filter": "Pillow LANCZOS"
+      },
+      "model": "global polynomial with shared radial terms",
+      "polynomialDegree": 4,
+      "radialMaxDegree": 5,
+      "coordinateConvention": "0-based pixel centers. W,H = final JPEG size. x right, y down. X=(x-(W-1)/2)/(W/2), Y=(y-(H-1)/2)/(H/2). Each row [i,j,dx,dy] adds (dx,dy)*X^i*Y^j to (x,y) to locate the sample in preResize. Crop included. All RGB channels share the coordinates.",
+      "inverseDisplacement": [
+        [
+          0,
+          0,
+          -3.740581524733622,
+          212.94842453350932
+        ],
+        [
+          1,
+          0,
+          1.1659497253477877,
+          0.1014328542751991
+        ],
+        [
+          0,
+          1,
+          0.06728794691448431,
+          0.09740273934164925
+        ],
+        [
+          2,
+          0,
+          2.4428821797487927,
+          -4.876765821087267
+        ],
+        [
+          1,
+          1,
+          -5.503700441452759,
+          0.7855547923451149
+        ],
+        [
+          0,
+          2,
+          0.20540640920247974,
+          -4.820602491323571
+        ],
+        [
+          3,
+          0,
+          -43.307581179544876,
+          -0.0686255954104365
+        ],
+        [
+          2,
+          1,
+          -0.3424456298252626,
+          -24.03148854259064
+        ],
+        [
+          1,
+          2,
+          -13.79815398574247,
+          -0.19141768367107018
+        ],
+        [
+          0,
+          3,
+          0.05511618501896847,
+          -7.501498483238102
+        ],
+        [
+          4,
+          0,
+          -1.9013968842260174,
+          1.773125552772093
+        ],
+        [
+          3,
+          1,
+          3.8090535036532427,
+          -0.8515661677872319
+        ],
+        [
+          2,
+          2,
+          -0.621640406631597,
+          3.7164851123468643
+        ],
+        [
+          1,
+          3,
+          1.7318188052985644,
+          -0.12488865959690179
+        ],
+        [
+          0,
+          4,
+          -0.11599600118382,
+          1.0526707417974421
+        ],
+        [
+          5,
+          0,
+          16.407110890743997,
+          0.0
+        ],
+        [
+          4,
+          1,
+          0.0,
+          9.237617056133175
+        ],
+        [
+          3,
+          2,
+          10.402022567410466,
+          0.0
+        ],
+        [
+          2,
+          3,
+          0.0,
+          5.856600941315136
+        ],
+        [
+          1,
+          4,
+          1.6487069876811518,
+          0.0
+        ],
+        [
+          0,
+          5,
+          0.0,
+          0.9282635981061946
+        ]
+      ],
+      "resample": "OpenCV remap INTER_LANCZOS4 float32 coordinates, valid source support only",
+      "jpeg": {
+        "quality": 91,
+        "subsampling": "4:4:4",
+        "optimize": true,
+        "originalExifPreserved": true
+      },
+      "previousJpegSha256": "7d88cddb258d48f120ba2f153f880ad25c9028e8c9a106c1111df11d538200c7",
+      "jpegSha256": "07ec629ab5572351e71c3f0fa804772af0ae338d4046ea66f2fe2819d43b25c8",
+      "bytes": 182148
+    }
+  },
+  {
+    "file": "practice/lake-reference.jpg",
+    "title": "Blue, I mean, black hour · IMG_3184 · Author edit",
+    "author": "Len Philpot (lphilpot)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://discuss.pixls.us/t/blue-i-mean-black-hour/62353",
+    "retrievedAt": "2026-12-12",
+    "originalUrl": "https://d2x313g9lpht1q.cloudfront.net/original/3X/2/b/2b8fbf50c34aab1d03e77e1525c252a9828c7299.jpeg",
+    "originalSha256": "1c824a6c38f7858359b3b7341c7b82c0f1b685584a723c22ba54e3fc2e16e929",
+    "size": [
+      1904,
+      1072
+    ]
+  },
+  {
+    "file": "composition/palmer-mirror.jpg",
+    "title": "Operating a hand drill at Vultee-Nashville, woman is working on a \"Vengeance\" dive bomber, Tennessee",
+    "author": "Alfred T. Palmer",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/fsac.1a35371/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/lange-furrows.jpg",
+    "title": "Power farming displaces tenants from the land in the western dry cotton area. Childress County, Texas Panhandle",
+    "author": "Dorothea Lange",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/fsa.8b32422/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/delano-fair.jpg",
+    "title": "At the Vermont state fair, Rutland",
+    "author": "Jack Delano",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/fsac.1a33924/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/stieglitz-steerage.jpg",
+    "title": "The Steerage",
+    "author": "Alfred Stieglitz",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.clevelandart.org/art/2019.22",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/tate-side.jpg",
+    "title": "Side",
+    "author": "Beth Tate",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Side_(Unsplash).jpg",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/evans-bethlehem.jpg",
+    "title": "Bethlehem graveyard and steel mill. Pennsylvania",
+    "author": "Walker Evans",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/ppmsca.36750/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/parks-watson.jpg",
+    "title": "Washington, D.C. Government charwoman (Ella Watson)",
+    "author": "Gordon Parks",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/fsa.8b14845/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/delano-proviso.jpg",
+    "title": "View in a departure yard at Chicago and Northwestern Railway Company's Proviso yard at twilight, Chicago, Ill.",
+    "author": "Jack Delano",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.loc.gov/resource/fsac.1a34650/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/adams-tetons.jpg",
+    "title": "The Tetons – Snake River, Grand Teton National Park, Wyoming",
+    "author": "Ansel Adams",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.archives.gov/research/still-pictures/highlights/the-tetons-snake-river",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "composition/anders-earthrise.jpg",
+    "title": "Earthrise (AS08-14-2383)",
+    "author": "NASA / Bill Anders",
+    "license": "Public Domain",
+    "sourceUrl": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+    "retrievedAt": "2026-12-12"
+  },
+  {
+    "file": "focus/sign.webp",
+    "title": "涩谷站 · 路沿落地式方向牌，28 mm 低机位仰拍，Blender Cycles 原创渲染",
+    "author": "赴光",
+    "license": "原创",
+    "sourceUrl": "#03-exposure",
+    "retrievedAt": "2026-12-12"
+  }
+]
